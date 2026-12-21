@@ -284,10 +284,10 @@
     if (task.operators) {
       specificHtml += `
         <div class="sub-block">
-          <h4>Các toán tử tìm kiếm nâng cao đã sử dụng (${task.operators.length} toán tử)</h4>
+          <h4>Chiến lược, từ khóa và toán tử tìm kiếm</h4>
           <div class="table-wrap">
             <table>
-              <thead><tr><th>Toán tử</th><th>Tác dụng</th><th>Ví dụ câu lệnh thực tế</th></tr></thead>
+              <thead><tr><th>Cách tra cứu</th><th>Tác dụng</th><th>Từ khóa hoặc câu lệnh</th></tr></thead>
               <tbody>
                 ${task.operators.map((o) => `
                   <tr>
@@ -327,7 +327,7 @@
             <div class="prompt-tabs" data-prompt-switch>
               <button type="button" class="prompt-tab active" data-mode="compare">Song song</button>
               <button type="button" class="prompt-tab" data-mode="initial">Chỉ bản đầu</button>
-              <button type="button" class="prompt-tab" data-mode="improved">Chỉ bản cải tiến</button>
+              <button type="button" class="prompt-tab" data-mode="improved">Cải tiến & nâng cao</button>
             </div>
           </div>
           <div class="grid-2" id="prompt-grid">
@@ -337,7 +337,7 @@
               <div class="prompt-result"><strong>Nhận xét đầu ra:</strong> ${esc(pc.initialOutputSummary)}</div>
             </div>
             <div class="prompt-box improved" data-box="improved">
-              <div class="prompt-label">Prompt cải tiến</div>
+              <div class="prompt-label">Prompt cải tiến & nâng cao</div>
               <div class="prompt-text">${esc(pc.improvedPrompt)}</div>
               <div class="prompt-result"><strong>Nhận xét đầu ra:</strong> ${esc(pc.improvedOutputSummary)}</div>
             </div>
@@ -601,13 +601,14 @@
                   <td>${item.max}</td>
                   <td>
                     <select class="score-select" data-max="${item.max}" data-id="${item.id}">
+                      <option value="">Chưa chọn</option>
                       <option value="0.25">Mức 1</option>
                       <option value="0.5">Mức 2</option>
                       <option value="0.75">Mức 3</option>
-                      <option value="1" selected>Mức 4</option>
+                      <option value="1">Mức 4</option>
                     </select>
                   </td>
-                  <td id="est-${item.id}" style="font-family:var(--font-mono);font-weight:600;">${item.max.toFixed(2)}</td>
+                  <td id="est-${item.id}" style="font-family:var(--font-mono);font-weight:600;">—</td>
                 </tr>
               `).join("")}
             </tbody>
@@ -615,7 +616,7 @@
         </div>
         <div class="score-summary">
           <span>Tổng điểm tự ước lượng theo Rubric</span>
-          <span class="score-big" id="score-total">10.00 / 10</span>
+          <span class="score-big" id="score-total">Chưa tự đánh giá</span>
         </div>
       </section>
 
@@ -628,14 +629,16 @@
     const selects = root.querySelectorAll(".score-select");
     function updateScore() {
       let total = 0;
+      let complete = true;
       selects.forEach((sel) => {
         const max = parseFloat(sel.getAttribute("data-max"));
-        const val = max * parseFloat(sel.value);
+        const val = max * Number(sel.value);
         total += val;
+        if (sel.value === "") complete = false;
         const cell = document.getElementById("est-" + sel.getAttribute("data-id"));
-        if (cell) cell.textContent = val.toFixed(2);
+        if (cell) cell.textContent = sel.value === "" ? "—" : val.toFixed(2);
       });
-      document.getElementById("score-total").textContent = `${total.toFixed(2)} / 10`;
+      document.getElementById("score-total").textContent = complete ? `${total.toFixed(2)} / 10` : "Chưa tự đánh giá";
     }
     selects.forEach((sel) => sel.addEventListener("change", updateScore));
     updateScore();
@@ -707,10 +710,12 @@
           <h4 style="margin:0.75rem 0 0.3rem;">Kiến thức & kỹ năng quan trọng nhất</h4>
           <ul>${r.keyTakeaways.map((k) => `<li>${esc(k)}</li>`).join("")}</ul>
           <h4 style="margin:0.75rem 0 0.3rem;">Thách thức & bài học kinh nghiệm</h4>
-          <table>
-            <thead><tr><th>Thách thức</th><th>Bài học rút ra</th></tr></thead>
-            <tbody>${r.challengesAndLessons.map((c) => `<tr><td>${esc(c.challenge)}</td><td>${esc(c.lesson)}</td></tr>`).join("")}</tbody>
-          </table>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Thách thức</th><th>Bài học rút ra</th></tr></thead>
+              <tbody>${r.challengesAndLessons.map((c) => `<tr><td>${esc(c.challenge)}</td><td>${esc(c.lesson)}</td></tr>`).join("")}</tbody>
+            </table>
+          </div>
           <p style="margin-top:0.85rem;"><strong>Sự trưởng thành & định hướng tương lai:</strong> ${esc(r.futureGrowth)}</p>
         </section>
       </article>

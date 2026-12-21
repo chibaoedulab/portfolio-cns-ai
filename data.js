@@ -13,24 +13,18 @@ window.PORTFOLIO_DATA = {
   courseName: "Nhập môn Công nghệ số và ứng dụng Trí tuệ nhân tạo",
   academicTerm: "Học kỳ ... | Năm học 2026–2027",
   profile: {
-    fullName: "[Họ và tên của bạn]",
-    studentId: "[Mã sinh viên - tùy chọn]",
-    major: "[Ngành học của bạn]",
-    university: "[Tên trường / Khoa]",
-    email: "[email-lien-he@example.com hoặc xóa dòng này]",
+    fullName: "Hoàng Chí Bảo",
+    studentId: "MSSV: 26000373",
+    major: "Vật Lý Học",
+    university: "Đại học Khoa học Tự nhiên – Đại học Quốc gia Hà Nội",
+    email: "",
     avatar: "assets/images/avatar.jpg",
-    tagline: "[Một câu ngắn mô tả định hướng hoặc phương châm học tập của bạn]",
-    shortBio:
-      "[Viết 3–4 câu giới thiệu ngắn gọn về bản thân: bạn là ai, đang học ngành gì, điều gì khiến bạn hứng thú với công nghệ số và trí tuệ nhân tạo.]",
-    interests: [
-      "[Sở thích 1, ví dụ: Thiết kế thuyết trình & truyền thông số]",
-      "[Sở thích 2, ví dụ: Khám phá công cụ AI hỗ trợ học tập]",
-      "[Sở thích 3, ví dụ: Đọc sách / Nhiếp ảnh / Thể thao]"
-    ],
-    learningGoals:
-      "[Chia sẻ mục tiêu học tập trong môn học này và định hướng phát triển kỹ năng/nghề nghiệp của bạn trong 1–3 năm tới.]",
+    tagline: "[Cần bổ sung: Câu giới thiệu ngắn hoặc phương châm học tập]",
+    shortBio: "[Cần bổ sung: Đoạn giới thiệu bản thân]",
+    interests: ["[Cần bổ sung: Sở thích và mối quan tâm]"],
+    learningGoals: "[Cần bổ sung: Mục tiêu học tập và định hướng phát triển]",
     portfolioPurpose:
-      "Hệ thống hóa 6 bài tập thực hành của môn học tại một nơi duy nhất, thể hiện năng lực quản lý dữ liệu, tìm kiếm học thuật, làm việc nhóm trực tuyến, ứng dụng AI sáng tạo và tuân thủ đạo đức số; đồng thời làm hồ sơ năng lực cá nhân dễ dàng chia sẻ."
+      "Tập hợp sáu bài tập thực hành, trình bày quy trình thực hiện và minh chứng của từng nhiệm vụ trong học phần."
   },
 
   // ---------------- 6 NHIỆM VỤ (TRANG DỰ ÁN) ----------------
@@ -41,43 +35,34 @@ window.PORTFOLIO_DATA = {
       module: "Bài tập 1 · Mục 1.4",
       title: "Quản lý tệp và thư mục",
       subtitle: "Máy tính và các thiết bị ngoại vi",
-      objective:
-        "Xây dựng cấu trúc thư mục khoa học, quy tắc đặt tên tệp nhất quán giúp lưu trữ, phân loại và truy xuất tài liệu học tập nhanh chóng.",
+      objective: "Thực hành tạo thư mục, tạo và đổi tên tệp, sao chép, di chuyển, xóa và khôi phục tệp.",
       summary:
-        "[Tóm tắt quy trình bạn đã sắp xếp lại thư mục trên máy tính hoặc Google Drive: bạn gom nhóm theo học kỳ/môn học/dự án như thế nào và quy ước đặt tên ra sao.]",
-      folderTree: `Tai-lieu-hoc-tap/
-├── 2026-HK1/
-│   ├── Nhap-mon-CNS-AI/
-│   │   ├── 01-Bai-giang/
-│   │   │   └── 2026-09-10_C1_Tong-quan-CNS_v1.0.pdf
-│   │   ├── 02-Bai-tap/
-│   │   │   ├── NV1_Quan-ly-tep/
-│   │   │   └── NV2_Tim-kiem-thong-tin/
-│   │   ├── 03-Minh-chung/
-│   │   └── 04-Portfolio-cuoi-ky/
-│   └── [Mon-hoc-khac]/
-└── Ca-nhan/
-    ├── Hinh-anh/
-    └── Giay-to-quan-trong/`,
-      namingRuleTitle: "Quy tắc đặt tên tệp chuẩn",
-      namingRulePattern: "YYYY-MM-DD_MaMon_TenNoiDung_v1.0.ext",
+        "Báo cáo thực hành trên Fedora Workstation. Trong Documents, tôi tạo thư mục ThucHanh_HoangChiBao và đổi tên GhiChu.txt thành GhiChuQuanTrong.txt. Tôi tạo thư mục con TaiLieu, chép vào đó một bản GhiChuQuanTrong.txt rồi di chuyển DiChuyen.txt vào thư mục này. Sau đó tôi thực hành đưa bản ghi chú vào Thùng rác, xác nhận thao tác xóa vĩnh viễn với DiChuyen.txt và khôi phục bản ghi chú.",
+      folderTree: `Documents/
+└── ThucHanh_HoangChiBao/
+    ├── GhiChuQuanTrong.txt
+    └── TaiLieu/
+        ├── GhiChuQuanTrong.txt
+        └── DiChuyen.txt`,
+      namingRuleTitle: "Mẫu tên dùng trong bài",
+      namingRulePattern: "ThucHanh_HoTenSinhVien",
       namingRules: [
-        { part: "YYYY-MM-DD", meaning: "Ngày tạo/cập nhật giúp tự động sắp xếp đúng thứ tự thời gian." },
-        { part: "MaMon", meaning: "Mã môn viết tắt không dấu (ví dụ: CNSAI) giúp dễ tìm kiếm." },
-        { part: "TenNoiDung", meaning: "Mô tả ngắn gọn nội dung, dùng dấu gạch nối thay khoảng trắng." },
-        { part: "v1.0 / Final", meaning: "Phân biệt phiên bản nháp và bản chính thức, tránh nhầm lẫn." }
+        { part: "ThucHanh_HoangChiBao", meaning: "Tiền tố ThucHanh và họ tên viết liền, không dấu, ngăn cách bằng dấu gạch dưới." },
+        { part: "TaiLieu", meaning: "Thư mục con làm đích cho thao tác sao chép và di chuyển." },
+        { part: "GhiChu.txt → GhiChuQuanTrong.txt", meaning: "Đổi phần tên để phân biệt ghi chú quan trọng và giữ phần mở rộng .txt." },
+        { part: "DiChuyen.txt", meaning: "Tên tệp văn bản dùng để minh chứng thao tác di chuyển." }
       ],
       designRationale:
-        "[Giải thích lý do bạn chọn cấu trúc phân cấp này (ví dụ: độ sâu tối đa 3–4 cấp, không đặt tên tiếng Việt có dấu để tránh lỗi đồng bộ/link web, dễ sao lưu và chia sẻ nhóm).]",
+        "Thư mục riêng gom các tệp thực hành, còn TaiLieu tạo vị trí đích để kiểm tra kết quả hai thao tác. Sao chép giữ một bản ở mỗi thư mục. Di chuyển đưa tệp sang vị trí mới. Cây trên ghi lại trạng thái trước các bước xóa và khôi phục. [Cần bổ sung: Lý do cá nhân khi chọn cấu trúc và quy ước tên]",
       images: [
-        {
-          src: "assets/images/nv1-cay-thu-muc.png",
-          caption: "Ảnh chụp màn hình thực tế cấu trúc thư mục trên máy tính hoặc Google Drive."
-        }
+        { src: "assets/images/nv1-doi-ten.png", caption: "Hộp thoại đổi tên tệp thành GhiChuQuanTrong.txt." },
+        { src: "assets/images/nv1-cay-thu-muc.png", caption: "Thư mục thực hành chứa tệp ghi chú và thư mục con TaiLieu." },
+        { src: "assets/images/nv1-sao-chep.png", caption: "Bản sao GhiChuQuanTrong.txt trong TaiLieu." },
+        { src: "assets/images/nv1-di-chuyen.png", caption: "Hai tệp trong TaiLieu sau thao tác sao chép và di chuyển." },
+        { src: "assets/images/nv1-xoa-vinh-vien.png", caption: "Hộp thoại xác nhận xóa vĩnh viễn DiChuyen.txt." },
+        { src: "assets/images/nv1-khoi-phuc.png", caption: "Quy trình khôi phục ghi chú từ Thùng rác." }
       ],
-      attachments: [
-        // { label: "Xem bản PDF bài tập 1", url: "https://drive.google.com/..." }
-      ]
+      attachments: []
     },
     {
       id: "nv-2",
@@ -86,64 +71,53 @@ window.PORTFOLIO_DATA = {
       title: "Tìm kiếm & đánh giá thông tin",
       subtitle: "Khai thác dữ liệu và thông tin",
       objective:
-        "Vận dụng linh hoạt các toán tử tìm kiếm nâng cao để thu thập tài liệu học thuật uy tín và đánh giá độ tin cậy của nguồn tin có hệ thống.",
+        "Tìm và đánh giá tài liệu về ứng dụng AI và học máy trong vật lý lượng tử, vật liệu và vật lý hạt nhân.",
       summary:
-        "[Nêu chủ đề bạn đã tìm kiếm và tóm tắt chiến lược lọc từ khóa, thu hẹp phạm vi kết quả từ hàng triệu kết quả xuống các nguồn chính thống.]",
+        "Báo cáo chọn các công trình tiêu biểu giai đoạn 2017–2025 về trạng thái lượng tử mạng nơ-ron, học máy lượng tử, khám phá vật liệu tinh thể và học máy trong vật lý hạt nhân. Thư mục và liên kết được rà soát ngày 25/10/2026. Bốn kênh tìm kiếm gồm cơ sở dữ liệu học thuật, tạp chí chuyên ngành, sách chuyên khảo và nguồn mở chính thức. Báo cáo ưu tiên DOI hoặc trang chính thức, đối chiếu bản ghi ở nhà xuất bản và dùng PubMed/PMC khi có bản ghi phù hợp.",
       operators: [
         {
-          op: 'site:.edu.vn OR site:.gov',
-          purpose: "Giới hạn kết quả trong website giáo dục/chính phủ.",
-          queryExample: '[Ví dụ câu lệnh tìm kiếm thật của bạn với site:]'
+          op: "Từ khóa chủ đề",
+          purpose: "Tách các nhánh nghiên cứu để tìm tài liệu theo chủ đề.",
+          queryExample: "neural-network quantum states · machine learning quantum many-body · quantum machine learning · GNoME materials discovery · machine-learning crystal stability · machine learning nuclear physics"
         },
         {
-          op: 'filetype:pdf',
-          purpose: "Chỉ lấy tài liệu dạng PDF (báo cáo, giáo trình, nghiên cứu).",
-          queryExample: '[Ví dụ câu lệnh tìm kiếm thật của bạn với filetype:pdf]'
+          op: "Tiêu đề, tác giả và DOI",
+          purpose: "Đối chiếu tiêu đề, tác giả, năm, tạp chí, tập/trang và bản ghi cuối cùng.",
+          queryExample: "Báo cáo mô tả cách tra cứu theo các trường này."
         },
         {
-          op: '"cụm từ chính xác"',
-          purpose: "Tìm đúng cụm từ liền nhau, tránh nhiễu kết quả.",
-          queryExample: '[Ví dụ câu lệnh tìm kiếm thật của bạn với dấu ngoặc kép]'
-        },
-        {
-          op: 'intitle:',
-          purpose: "Yêu cầu từ khóa xuất hiện trực tiếp trong tiêu đề trang.",
-          queryExample: '[Ví dụ câu lệnh tìm kiếm thật của bạn với intitle:]'
-        },
-        {
-          op: '-từ_loại_trừ',
-          purpose: "Loại bỏ nguồn thương mại hoặc từ khóa không liên quan.",
-          queryExample: '[Ví dụ câu lệnh tìm kiếm thật của bạn với dấu trừ]'
+          op: "[Cần bổ sung: Các toán tử tìm kiếm thực sự đã dùng]",
+          purpose: "Các từ khóa trên được ghi trong báo cáo.",
+          queryExample: "[Cần bổ sung: Câu lệnh tìm kiếm nguyên văn có toán tử]"
         }
       ],
       evaluationTable: {
-        headers: ["Nguồn tài liệu", "Tính cập nhật", "Độ uy tín / Tác giả", "Độ chính xác / Bằng chứng", "Kết luận"],
+        headers: ["Nguồn và năm", "A / P / M / C / U", "Tổng / Hạng", "Nhận định trong báo cáo"],
         rows: [
-          [
-            "[Tên bài báo / URL nguồn 1]",
-            "[Năm xuất bản]",
-            "[Cơ quan / Tác giả]",
-            "[Có trích dẫn/số liệu không?]",
-            "Tin cậy - Sử dụng"
-          ],
-          [
-            "[Tên bài báo / URL nguồn 2]",
-            "[Năm xuất bản]",
-            "[Cơ quan / Tác giả]",
-            "[Có trích dẫn/số liệu không?]",
-            "Cần kiểm chứng / Loại"
-          ]
+          ["Carleo và Troyer (2017), Science · DOI 10.1126/science.aag2302", "3 / 3 / 3 / 3 / 2", "14 / A", "Công trình nền tảng về trạng thái lượng tử mạng nơ-ron, phương pháp rõ. Cần đọc nghiên cứu tiếp nối."],
+          ["Mehta và cộng sự (2019), Physics Reports · DOI 10.1016/j.physrep.2019.03.001", "3 / 3 / 3 / 3 / 2", "14 / A", "Tổng quan phản biện có notebook, hữu ích để nhập môn và truy về tài liệu gốc."],
+          ["Schuld và Killoran (2019), Physical Review Letters · DOI 10.1103/PhysRevLett.122.040504", "3 / 3 / 3 / 2 / 2", "13 / A", "Phân tích lý thuyết về không gian đặc trưng lượng tử. Cần đọc tiếp để đánh giá ứng dụng thực tế."],
+          ["Carleo và cộng sự (2019), Reviews of Modern Physics · DOI 10.1103/RevModPhys.91.045002", "3 / 3 / 3 / 3 / 2", "14 / A", "Khung khái niệm có hệ thống về học máy trong khoa học vật lý, phạm vi chọn lọc."],
+          ["Butler và cộng sự (2018), Nature · DOI 10.1038/s41586-018-0337-2", "3 / 3 / 3 / 3 / 2", "14 / A", "Tổng quan về học máy cho phân tử và vật liệu. Cần bổ sung các phương pháp mới sau năm 2018."],
+          ["Boehnlein và cộng sự (2022), Reviews of Modern Physics · DOI 10.1103/RevModPhys.94.031003", "3 / 3 / 3 / 3 / 2", "14 / A", "Tổng quan bao quát lý thuyết, thí nghiệm, vận hành máy gia tốc và dữ liệu trong vật lý hạt nhân."],
+          ["Gentile và cộng sự (2021), Nature Physics · DOI 10.1038/s41567-021-01201-7", "3 / 3 / 3 / 2 / 2", "13 / A", "Nghiên cứu gốc học mô hình lượng tử từ dữ liệu thí nghiệm. Kết luận gắn với cấu hình và dữ liệu thử nghiệm."],
+          ["Merchant và cộng sự (2023), Nature (GNoME) · DOI 10.1038/s41586-023-06735-9", "3 / 3 / 3 / 3 / 2", "14 / A*", "Sàng lọc quy mô lớn, có dữ liệu và mã đi kèm. Cần đọc cùng nguồn phản biện về tính mới, khả năng tổng hợp và công dụng."],
+          ["Cheetham và Seshadri (2024), Chemistry of Materials · DOI 10.1021/acs.chemmater.4c00643", "3 / 3 / 2 / 2 / 3", "13 / A*", "Góc nhìn phản biện về tính mới, độ đáng tin và công dụng của kết quả GNoME."],
+          ["Riebesell và cộng sự (2025), Nature Machine Intelligence · DOI 10.1038/s42256-025-01055-1", "3 / 3 / 3 / 2 / 3", "14 / A", "Khung Matbench Discovery có chỉ số, mã và dữ liệu. Đọc kèm bản đính chính tháng 9/2025, DOI 10.1038/s42256-025-01117-4."],
+          ["Tanaka, Tomiya và Hashimoto (2021), Springer · DOI 10.1007/978-981-33-6108-9", "3 / 3 / 2 / 2 / 2", "12 / B", "Sách xây dựng kiến thức nền về học sâu qua các bài toán vật lý."],
+          ["Schütt và cộng sự, biên tập (2020), Springer · DOI 10.1007/978-3-030-40245-7", "3 / 3 / 2 / 2 / 2", "12 / B", "Tuyển tập liên ngành về học máy và vật lý lượng tử. Chọn chương theo câu hỏi nghiên cứu."],
+          ["Garikipati (2024), Springer · DOI 10.1007/978-3-031-62029-4", "3 / 3 / 2 / 1 / 3", "12 / B", "Hữu ích cho mô hình hóa bằng học máy khoa học trong vật lý liên tục, liên hệ gián tiếp với QML và GNoME."],
+          ["Materials Project (2023), dữ liệu GNoME · DOI 10.17188/2009989", "3 / 3 / 3 / 2 / 3", "14 / A", "Kho dữ liệu chính thức hỗ trợ tra cứu cấu trúc tính toán. Cần ghi phiên bản và ngày truy cập."],
+          ["U.S. Department of Energy / Jefferson Lab (2023), Machine Learning Takes Hold in Nuclear Physics", "3 / 2 / 1 / 1 / 2", "9 / C", "Bài giới thiệu bối cảnh. Dùng để lần về nghiên cứu gốc."]
         ]
       },
       analysis:
-        "[Phân tích sâu về hiệu quả trước và sau khi dùng kết hợp nhiều toán tử (số lượng kết quả giảm ra sao, chất lượng nguồn tăng như thế nào) và bài học về kiểm chứng thông tin (ví dụ khung CRAAP).]",
-      images: [
-        {
-          src: "assets/images/nv2-ket-qua-tim-kiem.png",
-          caption: "Ảnh chụp kết quả tìm kiếm bằng toán tử nâng cao trên trình duyệt."
-        }
-      ],
-      attachments: []
+        "A là chuyên môn tác giả, P là nơi xuất bản, M là phương pháp và dữ liệu, C là khả năng truy dẫn và độ lan tỏa, U là mức cập nhật. Mỗi tiêu chí có 1–3 điểm. Hạng A: 13–15, B: 10–12, C: 5–9. Dấu * yêu cầu đọc các nguồn cùng chủ đề để cân bằng diễn giải. Bảng gồm 10 bài báo hoặc góc nhìn, 3 sách và 2 nguồn mở. Báo cáo phân biệt công dụng của từng loại nguồn và dùng điểm để so sánh trong phạm vi bài. Với GNoME, báo cáo đối chiếu hơn 2,2 triệu cấu trúc phát hiện qua tính toán, 381.000 cấu trúc mới trong bao lồi cập nhật, khoảng 421.000 tinh thể ổn định theo tiêu chí tính toán và 736 cấu trúc được thực nghiệm hiện thực hóa độc lập. Phản biện của Cheetham và Seshadri cùng khung Matbench Discovery giúp đặt các con số vào bối cảnh phương pháp, tính mới và khả năng kiểm chứng. [Cần bổ sung: Kết quả trước và sau khi dùng toán tử, nếu đã ghi lại]",
+      images: [],
+      attachments: [
+        { label: "Dữ liệu GNoME trên Materials Project", url: "https://materialsproject.org/gnome" },
+        { label: "Bài giới thiệu của U.S. Department of Energy", url: "https://www.energy.gov/science/np/articles/machine-learning-takes-hold-nuclear-physics" }
+      ]
     },
     {
       id: "nv-3",
@@ -152,34 +126,119 @@ window.PORTFOLIO_DATA = {
       title: "Viết Prompt hiệu quả",
       subtitle: "Tổng quan về trí tuệ nhân tạo",
       objective:
-        "Áp dụng các nguyên tắc Prompt Engineering (Vai trò, Bối cảnh, Nhiệm vụ, Định dạng, Ràng buộc) để nâng cao chất lượng đầu ra của AI và phân tích sự khác biệt.",
+        "Thử ba mức độ chi tiết của prompt và đánh giá ảnh hưởng đến chất lượng câu trả lời của ChatGPT.",
       summary:
-        "[Mô tả tác vụ học tập cụ thể bạn giao cho AI (ví dụ: tóm tắt bài nghiên cứu, lập kế hoạch ôn thi, giải thích khái niệm khó) và công cụ AI đã sử dụng.]",
+        "Ba tác vụ gồm tóm tắt mục 8.1–8.3 của chương Photosynthesis trong Biology 2e (OpenStax), giải thích hiệu ứng nhà kính và tạo câu hỏi ôn tập quang hợp. Mỗi tác vụ được thử với prompt cơ bản, cải tiến và nâng cao. Phần so sánh giữ đủ ba mức thực nghiệm.",
       promptComparison: {
-        toolUsed: "[Tên công cụ AI bạn đã dùng, ví dụ: Gemini / ChatGPT / Claude]",
-        initialPrompt: "[Dán nguyên văn Prompt ban đầu đơn giản, ngắn gọn mà bạn đã nhập]",
+        toolUsed: "ChatGPT",
+        initialPrompt: `Tác vụ 1 — Tóm tắt quang hợp
+Hãy đọc tài liệu dưới đây và tóm tắt những nội dung chính về quá trình quang hợp ở thực vật. Trình bày ngắn gọn, dễ hiểu.
+https://openstax.org/books/biology-2e/pages/8-introduction
+
+Tác vụ 2 — Giải thích hiệu ứng nhà kính
+Hãy giải thích hiệu ứng nhà kính là gì. Trình bày ngắn gọn, dễ hiểu để sinh viên có thể nắm được khái niệm này.
+
+Tác vụ 3 — Tạo câu hỏi ôn tập quang hợp
+Hãy tạo 10 câu hỏi ôn tập về quá trình quang hợp ở thực vật. Các câu hỏi cần giúp sinh viên ghi nhớ và hiểu những kiến thức cơ bản của chủ đề.`,
         initialOutputSummary:
-          "[Tóm tắt đặc điểm kết quả AI trả về lần 1: ví dụ còn chung chung, thiếu ví dụ, bố cục dài dòng hoặc chưa đúng trình độ...]",
-        improvedPrompt:
-          "[Dán nguyên văn Prompt cải tiến có đủ: Vai trò + Bối cảnh + Nhiệm vụ cụ thể + Ràng buộc/Tiêu chí + Định dạng đầu ra]",
+          "Ở tác vụ 1, bản tóm tắt có các kiến thức chính nhưng trọng tâm ôn tập chưa rõ. Ở tác vụ 2, câu trả lời dễ hiểu, nêu cơ chế và khí nhà kính ở mức khái quát. Ở tác vụ 3, AI tạo 10 câu tự luận theo mức nhận thức và sơ đồ tổng kết, chưa kèm đáp án.",
+        improvedPrompt: `Tác vụ 1 — Tóm tắt quang hợp
+Cải tiến
+Hãy tóm tắt tài liệu dưới đây về quá trình quang hợp ở thực vật.
+Yêu cầu:
+Chia nội dung thành các ý chính.
+Nêu khái niệm và vai trò của quang hợp.
+Trình bày các giai đoạn chính của quá trình quang hợp.
+Giữ lại những thuật ngữ khoa học quan trọng.
+Sử dụng ngôn ngữ dễ hiểu, phù hợp với sinh viên.
+https://openstax.org/books/biology-2e/pages/8-introduction
+
+Nâng cao
+Bạn là trợ giảng môn Sinh học. Hãy giúp tôi tóm tắt tài liệu dưới đây để phục vụ việc ôn tập.
+Yêu cầu:
+Chia nội dung thành các phần có tiêu đề rõ ràng.
+Với mỗi phần, trình bày ý chính và giải thích ngắn gọn.
+Làm rõ mối liên hệ giữa pha sáng và chu trình Calvin.
+Giữ lại các khái niệm, thuật ngữ và thông tin quan trọng trong tài liệu.
+Cuối phần tóm tắt, lập một bảng gồm hai cột: "Nội dung" và "Kiến thức cần nhớ".
+Không tự ý bổ sung thông tin không có trong tài liệu. Nếu tài liệu chưa đề cập đến một nội dung nào đó, hãy nói rõ.
+https://openstax.org/books/biology-2e/pages/8-introduction
+
+Tác vụ 2 — Giải thích hiệu ứng nhà kính
+Cải tiến
+Hãy giải thích khái niệm hiệu ứng nhà kính.
+Yêu cầu:
+Nêu định nghĩa và nguyên nhân hình thành hiệu ứng nhà kính.
+Giải thích cơ chế hoạt động theo từng bước.
+Nêu một số khí nhà kính phổ biến.
+Phân biệt hiệu ứng nhà kính tự nhiên và hiện tượng nóng lên toàn cầu.
+Đưa ra ví dụ thực tế để minh họa.
+Sử dụng ngôn ngữ dễ hiểu, phù hợp với sinh viên.
+
+Nâng cao
+Bạn là giảng viên môn Khoa học môi trường. Hãy giải thích hiệu ứng nhà kính cho một sinh viên chưa có kiến thức chuyên sâu về khí hậu.
+Yêu cầu:
+Bắt đầu bằng một tình huống thực tế hoặc phép so sánh gần gũi để dẫn nhập khái niệm.
+Giải thích cơ chế hiệu ứng nhà kính theo trình tự: bức xạ Mặt Trời đi vào khí quyển → bề mặt Trái Đất hấp thụ năng lượng → Trái Đất phát ra bức xạ hồng ngoại → khí nhà kính hấp thụ và phát xạ lại một phần năng lượng.
+Giải thích vai trò của các khí nhà kính như CO₂, CH₄ và hơi nước.
+Phân biệt hiệu ứng nhà kính tự nhiên với hiệu ứng nhà kính tăng cường do hoạt động của con người.
+Đưa ra ví dụ thực tế và một số hậu quả của hiện tượng nóng lên toàn cầu.
+Cuối bài, lập bảng gồm hai cột: "Khái niệm" và "Nội dung cần nhớ".
+Trình bày theo từng bước, giải thích rõ mối liên hệ giữa các bước, tránh sử dụng thuật ngữ chuyên môn mà không giải thích.
+
+Tác vụ 3 — Tạo câu hỏi ôn tập quang hợp
+Cải tiến
+Hãy tạo bộ câu hỏi ôn tập về quá trình quang hợp ở thực vật.
+Yêu cầu:
+Tạo 10 câu hỏi trắc nghiệm, mỗi câu có 4 phương án lựa chọn.
+Tạo thêm 5 câu hỏi tự luận ngắn.
+Nội dung bao gồm khái niệm, vai trò, pha sáng và chu trình Calvin.
+Câu hỏi có mức độ từ dễ đến trung bình.
+Cung cấp đáp án cho từng câu hỏi.
+Trình bày rõ ràng, dễ sử dụng để ôn tập.
+
+Nâng cao
+Bạn là giảng viên môn Sinh học, có nhiệm vụ xây dựng bộ câu hỏi ôn tập giúp sinh viên hiểu và ghi nhớ kiến thức về quá trình quang hợp ở thực vật.
+Hãy tạo một bộ câu hỏi theo các yêu cầu sau:
+Chia câu hỏi thành ba mức độ:
+Nhận biết: kiểm tra khả năng ghi nhớ khái niệm và thuật ngữ.
+Thông hiểu: kiểm tra khả năng giải thích cơ chế và vai trò của các giai đoạn.
+Vận dụng: yêu cầu áp dụng kiến thức để giải thích một tình huống liên quan đến quang hợp.
+Tạo 12 câu hỏi trắc nghiệm, mỗi mức độ gồm 4 câu. Mỗi câu có 4 phương án và chỉ có một đáp án đúng.
+Tạo thêm 3 câu hỏi tự luận ngắn, tập trung vào mối liên hệ giữa pha sáng và chu trình Calvin.
+Sau phần câu hỏi, trình bày đáp án và giải thích ngắn gọn lý do chọn đáp án đúng.
+Không lặp lại cùng một nội dung kiến thức trong nhiều câu hỏi.
+Sử dụng thuật ngữ sinh học chính xác, nhưng diễn đạt phù hợp với sinh viên.
+Ví dụ về cách phân loại:
+Nhận biết: Nêu khái niệm hoặc xác định chức năng của một thành phần.
+Thông hiểu: Giải thích vì sao một quá trình xảy ra hoặc mối liên hệ giữa hai giai đoạn.
+Vận dụng: Dựa vào một tình huống giả định để dự đoán sự thay đổi của quá trình.
+Hãy trình bày riêng phần câu hỏi và phần đáp án để người học có thể tự làm trước khi kiểm tra kết quả.`,
         improvedOutputSummary:
-          "[Tóm tắt kết quả cải thiện rõ rệt lần 2: cụ thể, đúng ngữ cảnh, có bảng/ví dụ rõ ràng, bám sát yêu cầu học tập.]",
+          "Tác vụ 1: Bản cải tiến định hướng rõ khái niệm, vai trò, các giai đoạn và thuật ngữ. Bản nâng cao có tiêu đề, bảng tổng hợp, giới hạn tài liệu và làm rõ liên hệ giữa pha sáng với chu trình Calvin. Tác vụ 2: Bản cải tiến giải thích cơ chế theo bốn bước và có ví dụ. Bản nâng cao thêm tình huống dẫn nhập, sơ đồ và bảng tổng kết. Tác vụ 3: Bản cải tiến có 10 câu trắc nghiệm, 5 câu tự luận và đáp án. Bản nâng cao có 12 câu trắc nghiệm theo ba mức, 3 câu tự luận và phần giải thích đáp án. Báo cáo nhận xét các bản nâng cao dài hơn, nên mức chi tiết cần phù hợp với mục đích ôn tập.",
         techniquesApplied: [
-          "Role Prompting (Gán vai trò chuyên gia / người hướng dẫn)",
-          "Context & Audience (Cung cấp bối cảnh và trình độ người đọc)",
-          "Constraints & Format (Giới hạn độ dài, yêu cầu cấu trúc bảng/danh sách)",
-          "Iterative Refinement / Few-shot (Tinh chỉnh nhiều vòng hoặc đưa ví dụ mẫu)"
+          "Role prompting: giao vai trò trợ giảng hoặc giảng viên",
+          "Nêu đối tượng và mục tiêu học tập",
+          "Quy định phạm vi, thứ tự và định dạng đầu ra",
+          "Few-shot prompting: đưa ví dụ phân loại câu hỏi theo mức độ"
         ],
         mechanismAnalysis:
-          "[Giải thích ngắn gọn nhưng sâu sắc vì sao Prompt mới hiệu quả hơn: mô hình ngôn ngữ lớn (LLM) dự đoán câu trả lời dựa trên ngữ cảnh trong prompt; khi giảm sự mơ hồ và neo đúng vai trò/định dạng, AI thu hẹp không gian sinh từ vào đúng mục tiêu thay vì trả lời trung bình, chung chung.]"
+          "Vai trò và đối tượng học tập định hướng cách ChatGPT diễn đạt. Chia nhiệm vụ thành tiêu chí cụ thể giúp mô hình tập trung vào nội dung bắt buộc, còn ví dụ phân loại làm rõ kiểu câu hỏi cần tạo. Chỉ dẫn bám tài liệu giới hạn phạm vi tóm tắt. Báo cáo lưu ý kiểm tra tính chính xác của đầu ra và chọn mức chi tiết phù hợp với việc ôn nhanh hay học sâu."
       },
       images: [
-        {
-          src: "assets/images/nv3-so-sanh-prompt.png",
-          caption: "Ảnh chụp thực tế cuộc hội thoại thử nghiệm Prompt ban đầu và cải tiến."
-        }
+        { src: "assets/images/nv3-tom-tat-co-ban.png", caption: "Tóm tắt quang hợp với prompt cơ bản." },
+        { src: "assets/images/nv3-tom-tat-cai-tien.png", caption: "Tóm tắt quang hợp với prompt cải tiến." },
+        { src: "assets/images/nv3-tom-tat-nang-cao.png", caption: "Tóm tắt quang hợp với prompt nâng cao." },
+        { src: "assets/images/nv3-nha-kinh-co-ban.png", caption: "Giải thích hiệu ứng nhà kính với prompt cơ bản." },
+        { src: "assets/images/nv3-nha-kinh-cai-tien.png", caption: "Giải thích hiệu ứng nhà kính với prompt cải tiến." },
+        { src: "assets/images/nv3-nha-kinh-nang-cao.png", caption: "Giải thích hiệu ứng nhà kính với prompt nâng cao." },
+        { src: "assets/images/nv3-on-tap-co-ban.png", caption: "Câu hỏi ôn tập với prompt cơ bản." },
+        { src: "assets/images/nv3-on-tap-cai-tien.png", caption: "Câu hỏi ôn tập với prompt cải tiến." },
+        { src: "assets/images/nv3-on-tap-nang-cao.png", caption: "Câu hỏi ôn tập với prompt nâng cao." }
       ],
-      attachments: []
+      attachments: [
+        { label: "OpenStax Biology 2e – Chương Photosynthesis", url: "https://openstax.org/books/biology-2e/pages/8-introduction" }
+      ]
     },
     {
       id: "nv-4",
@@ -188,34 +247,39 @@ window.PORTFOLIO_DATA = {
       title: "Hợp tác trực tuyến",
       subtitle: "Giao tiếp và hợp tác trong môi trường số",
       objective:
-        "Sử dụng hiệu quả công cụ quản lý dự án trực tuyến để lập kế hoạch, phân công nhiệm vụ, theo dõi tiến độ và tối ưu hóa làm việc nhóm.",
+        "Tổ chức các bước khởi tạo, phân công, chia sẻ tài nguyên và phản hồi trong dự án nhóm EzStudy.",
       summary:
-        "[Giới thiệu tên dự án nhóm, số thành viên và công cụ quản lý dự án bạn đã sử dụng (Trello, Notion, Asana, Jira, Google Workspace...).]",
+        "EzStudy là dự án phần mềm quản lý học tập cho sinh viên. Báo cáo cá nhân ghi lại giai đoạn khởi tạo và phối hợp tháng 11/2026. Tôi chủ động mời nhóm thảo luận, đề xuất Trello, chia sẻ tài liệu và chỉ ra vì sao đường dẫn tệp trên máy cá nhân không mở được từ máy khác.",
       collaboration: {
-        toolName: "[Tên công cụ: ví dụ Trello / Notion / ClickUp]",
-        teamSize: "[Số thành viên]",
+        toolName: "Trello, Discord, Google Docs và Google Drive",
+        teamSize: "5 thành viên theo tên tệp phân công",
         workflowSteps: [
-          "[Bước 1: Tạo bảng công việc với các cột Cần làm / Đang làm / Chờ duyệt / Hoàn thành]",
-          "[Bước 2: Gắn nhãn ưu tiên, hạn chót (Deadline) và phân công rõ từng thành viên]",
-          "[Bước 3: Trao đổi trực tiếp trên từng thẻ công việc & đính kèm tài liệu liên quan]",
-          "[Bước 4: Thiết lập tự động hóa / nhắc hạn / tổng hợp tiến độ hàng tuần]"
+          "Thảo luận trên Discord để thống nhất hướng làm phần mềm quản lý học tập. Dùng phòng thoại khi cần trao đổi nhanh.",
+          "Đề xuất và chia sẻ bảng Trello. Bảng khởi tạo có ba cột Cần làm, Đang thực hiện và Đã hoàn thành.",
+          "Chia sẻ Google Docs sau khi nhóm gửi bản phân công. Dùng tài liệu chung làm điểm tham chiếu và Google Drive để lưu tài liệu, biểu mẫu, ứng dụng và tệp kiểm tra chức năng.",
+          "Khi có góp ý về tài liệu, đề nghị xem lại đúng nội dung cần sửa. Khi gặp đường dẫn cục bộ, báo lỗi và đề xuất dùng địa chỉ trực tuyến có quyền truy cập hoặc gói tệp đầy đủ.",
+          "Rà lại người phụ trách và hạn của từng thẻ. Dùng lịch sử chỉnh sửa, nhận xét và kết quả chạy kiểm thử để xác nhận đóng góp hoặc tiến độ."
         ],
         rolesTable: {
-          headers: ["Hạng mục / Giai đoạn", "Người phụ trách", "Hạn chót", "Trạng thái / Minh chứng"],
+          headers: ["Hạng mục", "Người thực hiện theo minh chứng", "Trạng thái hoặc mốc ghi nhận"],
           rows: [
-            ["[Ví dụ: Lập dàn ý & nghiên cứu]", "[Tên / Vai trò]", "[dd/mm]", "Hoàn thành"],
-            ["[Ví dụ: Thiết kế slide / sản phẩm]", "[Tên / Vai trò]", "[dd/mm]", "Đang thực hiện"],
-            ["[Ví dụ: Kiểm duyệt & nộp bài]", "[Tên / Vai trò]", "[dd/mm]", "Chờ duyệt"]
+            ["Tạo Drive", "Chưa ghi trên thẻ", "Cần làm tại thời điểm chụp bảng"],
+            ["Tạo Google Docs", "Chưa ghi người tạo. Hoàng Chí Bảo chia sẻ liên kết.", "Đang thực hiện tại thời điểm chụp bảng. Báo cáo ghi nhận lần chia sẻ lúc 23:27."],
+            ["Tạo và chia sẻ Trello", "Hoàng Chí Bảo đề xuất và chia sẻ bảng.", "Đã hoàn thành trên bảng. Báo cáo ghi nhận lần chia sẻ lúc 18:28."],
+            ["Tạo Discord", "Chưa ghi trên thẻ", "Đã hoàn thành trên bảng"],
+            ["Soạn và chia sẻ bản phân công", "Thành viên đề xuất dự án", "Đã gửi tệp phân công. Báo cáo chỉ hiện tên tệp."],
+            ["Kiểm tra quyền truy cập tài nguyên", "Hoàng Chí Bảo phát hiện lỗi đường dẫn.", "Báo cáo ghi nhận phản hồi về đường dẫn cục bộ lúc 17:59."],
+            ["Kiểm thử chức năng", "Chưa có phân công chi tiết trong báo cáo cá nhân.", "Có bộ ca thử. [Cần bổ sung: Kết quả thực chạy kiểm thử EzStudy]"]
           ]
         },
         optimizationAnalysis:
-          "[Phân tích cách công cụ giúp tránh trùng lặp việc, minh bạch tiến độ và cách nhóm bạn tối ưu quy trình (quy ước giao tiếp, checklist kiểm tra chất lượng trước khi chuyển cột Hoàn thành).]"
+          "Trello là nơi theo dõi đầu việc, Discord dùng để nhắc và hỏi nhanh, Docs dùng cùng chỉnh sửa và Drive dùng lưu tài nguyên. Bài báo cáo đề xuất ghi rõ người phụ trách, hạn và mốc cập nhật trên thẻ, nêu vị trí và kết quả mong muốn khi góp ý, lưu lịch sử chỉnh sửa và thử quyền truy cập từ phía người nhận. [Cần bổ sung: Phân công chi tiết và hạn chót từng thành viên theo bản được phép công khai]"
       },
       images: [
-        {
-          src: "assets/images/nv4-quan-ly-du-an.png",
-          caption: "Ảnh chụp bảng quản lý dự án nhóm thể hiện phân công, nhãn và tiến độ."
-        }
+        { src: "assets/images/nv4-quan-ly-du-an.png", caption: "Phần nội dung bảng Trello với ba trạng thái giai đoạn khởi tạo." },
+        { src: "assets/images/nv4-tep-phan-cong.png", caption: "Tên tệp phân công được chia sẻ trong cuộc trao đổi nhóm." },
+        { src: "assets/images/nv4-tai-lieu-nhom.png", caption: "Các tệp kịch bản, hướng dẫn minh chứng và kế hoạch trong thư mục tài liệu." },
+        { src: "assets/images/nv4-thu-muc-ung-dung.png", caption: "Thư mục ứng dụng EzStudy và tệp kiểm tra chức năng." }
       ],
       attachments: []
     },
@@ -226,31 +290,29 @@ window.PORTFOLIO_DATA = {
       title: "Sáng tạo nội dung với AI",
       subtitle: "Sáng tạo nội dung số",
       objective:
-        "Kết hợp các công cụ AI tạo sinh và tư duy biên tập cá nhân để hoàn thiện một sản phẩm nội dung số (hình ảnh, video hoặc bài viết) rõ ràng, hấp dẫn và không lỗi kỹ thuật.",
+        "Kết hợp AI tạo văn bản, tạo minh họa và hỗ trợ thiết kế để làm một infographic cho nhân viên văn phòng.",
       summary:
-        "[Giới thiệu sản phẩm số của bạn: chủ đề, đối tượng hướng đến, thông điệp chính và lý do bạn chọn định dạng này.]",
+        "Infographic “Bảo vệ thị lực nơi công sở: 5 nguyên tắc chuẩn y khoa cho dân văn phòng” dùng bố cục dọc để trình bày năm chủ đề dễ đọc lướt: quy tắc 20-20-20, chớp mắt, khoảng cách công thái học, ánh sáng nơi làm việc và vi chất.",
       creativeProduct: {
-        format: "[Bài viết / Poster / Bộ slide / Video ngắn / Podcast...]",
-        toolsUsed: "[Liệt kê các công cụ AI & công cụ hậu kỳ đã dùng, ví dụ: Gemini + Canva + CapCut]",
-        // Nếu có video YouTube, dán link embed dạng https://www.youtube.com/embed/MA_VIDEO
-        // Nếu không dùng video, để chuỗi rỗng ""
+        format: "Infographic dọc (PNG)",
+        toolsUsed: "Google Gemini, Google Nano Banana và Canva AI",
         embedUrl: "",
         externalProductUrl: "",
         externalProductLabel: "Mở sản phẩm hoàn chỉnh",
         productionSteps: [
-          "[Bước 1 - Ý tưởng & Kịch bản: Dùng AI brainstorming dàn ý, sau đó tự chọn lọc và chỉnh giọng văn]",
-          "[Bước 2 - Tạo tư liệu thô: Sinh ảnh/âm thanh/nội dung nền bằng Prompt chi tiết]",
-          "[Bước 3 - Hậu kỳ & Kiểm lỗi: Tự dàn trang, căn chỉnh màu chữ, kiểm tra chính tả/lỗi hình ảnh AI]",
-          "[Bước 4 - Xuất bản: Xuất định dạng tối ưu và kiểm chứng lại trải nghiệm người xem]"
+          "Tạo dàn ý bằng Gemini. Prompt đầu yêu cầu tiêu đề, năm mục ngắn dưới 20 từ mỗi mục và câu kêu gọi hành động. Vòng hai yêu cầu “nâng cấp ngôn từ chuyên nghiệp hơn chuẩn y khoa hơn”.",
+          "Dùng Google Nano Banana tạo minh họa đồ họa phẳng về một nhân viên đeo kính làm việc trước laptop. Tinh chỉnh độ tương phản, ánh sáng và tông pastel ở vòng sau.",
+          "Đưa chữ và minh họa vào Canva, dùng Magic Design, tách nền và chia năm cụm nội dung. Dùng biểu tượng thị giác cho các mốc và thông số trong ấn phẩm.",
+          "Rà lại bản nháp, sửa lỗi như “màng phím nước mắt”, “tầm mặt”, “ánh sáng phồng” và “20 địa vị”. Chọn bảng màu, chỉnh kích thước chữ, khoảng trắng và căn lề cho bản cuối."
         ],
         aiRoleReflection:
-          "[Giải thích rõ phần nào AI hỗ trợ và phần nào do bạn trực tiếp biên tập, kiểm chứng để giữ dấu ấn sáng tạo riêng và chất lượng chuyên nghiệp.]"
+          "Báo cáo tự ước tính khoảng 40% khối lượng là nguyên liệu và khung do AI hỗ trợ, khoảng 60% là phần định hướng, đối chiếu thông tin, hiệu đính và hoàn thiện của cá nhân. Gemini giúp phát triển từ dàn ý đến thuật ngữ. Công cụ tạo ảnh giúp có hình minh họa nhất quán. Canva AI giúp dựng khung nhưng cần kiểm tra kỹ dấu và nội dung tiếng Việt. Báo cáo cũng nêu ba rủi ro cần kiểm soát: thông tin sức khỏe sai, bản quyền và tính minh bạch, cùng sự đồng dạng khi lạm dụng mẫu tự động. [Cần bổ sung: Nguồn y khoa gốc đã dùng để đối chiếu nội dung infographic]"
       },
       images: [
-        {
-          src: "assets/images/nv5-san-pham-ai.png",
-          caption: "Sản phẩm nội dung số hoàn thiện hoặc ảnh minh họa quá trình biên tập."
-        }
+        { src: "assets/images/nv5-san-pham-ai.png", caption: "Infographic hoàn chỉnh về bảo vệ thị lực nơi công sở." },
+        { src: "assets/images/nv5-van-ban-gemini.png", caption: "Đầu ra văn bản tiếng Việt ở vòng tinh chỉnh với Gemini." },
+        { src: "assets/images/nv5-minh-hoa-ai.png", caption: "Phiên bản minh họa sau khi tinh chỉnh sắc độ và ánh sáng." },
+        { src: "assets/images/nv5-ban-nhap-canva.png", caption: "Bản nháp trong Canva, trước khi sửa lỗi sinh chữ." }
       ],
       attachments: []
     },
@@ -261,42 +323,21 @@ window.PORTFOLIO_DATA = {
       title: "AI có trách nhiệm",
       subtitle: "An toàn và liêm chính học thuật trong môi trường số",
       objective:
-        "Xây dựng bộ nguyên tắc cá nhân (5–7 điều) về sử dụng AI có trách nhiệm, gắn với chính sách liêm chính học thuật và tư duy phản biện trước các rủi ro đạo đức AI.",
+        "Phân tích cách dùng AI trong học thuật và xây dựng sáu nguyên tắc cá nhân có hành động cụ thể.",
       summary:
-        "[Nêu cơ sở tham khảo (quy định liêm chính học thuật của trường, nguyên tắc AI có trách nhiệm phổ biến) mà bạn dựa vào để viết bộ cam kết cá nhân này.]",
+        "Báo cáo đối chiếu cách tiếp cận mà bài ghi nhận ở NEU, ĐHQGHN và RMIT Việt Nam về phạm vi cho phép, bảo mật và khai báo. Bài thử nghiệm dùng Google Gemini ở mức hỗ trợ có điều kiện cho tiểu luận Kinh tế học lao động. Vòng đầu gợi ý ba nhóm tác động và dàn ý bốn phần. Vòng sau gợi ý ba rủi ro và từ khóa để tự tra cứu: chi phí kiểm chứng, đồng dạng tư duy và mất cơ hội rèn kỹ năng. Theo báo cáo, tác giả tự tra công trình gốc, thu thập dữ liệu Việt Nam, viết lập luận và khai báo công cụ, mục đích hỗ trợ trong phụ lục.",
       principles: [
-        {
-          title: "Minh bạch khi sử dụng AI",
-          desc: "[Ghi chú rõ công cụ và phạm vi AI đã hỗ trợ trong bài tập/nghiên cứu, không nhận vơ nội dung AI tạo là hoàn toàn tự viết.]"
-        },
-        {
-          title: "Kiểm chứng sự thật & nguồn tin",
-          desc: "[Luôn đối chiếu số liệu, trích dẫn và lập luận từ AI với nguồn học thuật gốc để tránh hiện tượng 'ảo giác' (hallucination).]"
-        },
-        {
-          title: "Bảo vệ dữ liệu cá nhân & bảo mật",
-          desc: "[Không nhập thông tin nhạy cảm, mật khẩu, dữ liệu riêng tư của cá nhân/nhóm hoặc tài liệu nội bộ lên công cụ AI công cộng.]"
-        },
-        {
-          title: "Tôn trọng bản quyền & sở hữu trí tuệ",
-          desc: "[Không sao chép trái phép phong cách/tác phẩm có bản quyền và trích dẫn đầy đủ nguồn tài liệu tham khảo.]"
-        },
-        {
-          title: "Giữ vai trò chủ động & tư duy phản biện",
-          desc: "[Dùng AI để gợi mở, phản biện và tối ưu quy trình, không để AI làm thay tư duy cốt lõi hay đánh mất năng lực học thật.]"
-        },
-        {
-          title: "Nhận diện và giảm thiểu thiên kiến",
-          desc: "[Chủ động xem xét góc nhìn đa chiều khi AI có thể đưa ra câu trả lời thiên lệch về văn hóa, giới tính hoặc ngữ cảnh.]"
-        }
+        { title: "Làm chủ tư duy", desc: "Tự đọc đề, phác thảo câu hỏi và dàn ý trước khi mở AI. Tự làm phần lập luận và bài tập nền tảng." },
+        { title: "Minh bạch tuyệt đối", desc: "Lưu nhật ký các prompt chính và ghi mức độ, mục đích sử dụng AI trong phụ lục bài nộp." },
+        { title: "Kiểm chứng đa nguồn", desc: "Đối chiếu số liệu, điều khoản pháp luật và tài liệu do AI gợi ý với bài báo gốc hoặc văn bản chính thức." },
+        { title: "Tôn trọng bản quyền", desc: "Lần về tác giả gốc, trích dẫn theo APA và diễn đạt lại bằng văn phong cá nhân." },
+        { title: "Bảo mật dữ liệu", desc: "Giữ đề thi, bài giảng nội bộ, dữ liệu khảo sát định danh và tài liệu mật ngoài các công cụ AI công cộng." },
+        { title: "Tuân thủ ngữ cảnh", desc: "Xem mức độ cho phép trong đề cương từng học phần và hỏi giảng viên khi quy định chưa rõ." }
       ],
       policyLinkAndSolutions:
-        "[Phân tích mối liên hệ giữa bộ nguyên tắc cá nhân với chính sách của nhà trường/pháp luật hiện hành, đồng thời đề xuất giải pháp thực tế cho 1–2 tình huống khó xử về đạo đức AI trong môi trường đại học.]",
+        "Báo cáo dùng mô hình Đỏ – Vàng – Xanh của NEU để minh họa cách phân phạm vi sử dụng AI theo dạng đánh giá, mô tả cách ĐHQGHN đưa AI vào học tập dưới sự giám sát của người học và nêu yêu cầu ghi nhận vai trò AI trong phần đối chiếu với RMIT Việt Nam. Bài đề xuất một mẫu khai báo thống nhất và hướng dẫn thẩm định đầu ra từ năm nhất. Khi AI gợi ý trích dẫn, tra bài gốc hoặc văn bản chính thức trước khi dùng. Khi phạm vi sử dụng chưa rõ, đọc đề cương, hỏi giảng viên và ghi lại prompt cùng phần đóng góp của mình. Infographic tóm lược năm nguyên tắc và bốn bước dùng AI, còn bộ nguyên tắc trong báo cáo có thêm điều tuân thủ ngữ cảnh. [Cần bổ sung: URL chính thức của các văn bản và chính sách AI được nêu trong báo cáo]",
       images: [
-        {
-          src: "assets/images/nv6-infographic-dao-duc.png",
-          caption: "Infographic/Poster tóm tắt bộ nguyên tắc sử dụng AI có trách nhiệm (nếu có)."
-        }
+        { src: "assets/images/nv6-infographic-dao-duc.png", caption: "Infographic về chính sách, quy trình, ranh giới đạo đức và năm nguyên tắc cốt lõi." }
       ],
       attachments: []
     }
@@ -304,27 +345,16 @@ window.PORTFOLIO_DATA = {
 
   // ---------------- TRANG TỔNG KẾT & ĐÁNH GIÁ BẢN THÂN ----------------
   reflection: {
-    overallExperience:
-      "[Chia sẻ cảm nhận chung của bạn khi hoàn thành dự án Digital Portfolio: từ lúc lên ý tưởng, tập hợp minh chứng 6 nhiệm vụ đến khi tự đưa website lên GitHub Pages.]",
-    keyTakeaways: [
-      "[Kiến thức/kỹ năng 1 bạn tâm đắc nhất, ví dụ: cách tổ chức dữ liệu khoa học và tìm kiếm học thuật nhanh bằng toán tử]",
-      "[Kiến thức/kỹ năng 2, ví dụ: cách viết Prompt có cấu trúc thay vì hỏi chung chung]",
-      "[Kiến thức/kỹ năng 3, ví dụ: kỹ năng phối hợp nhóm trực tuyến và tự xuất bản trang web tĩnh lên GitHub]"
-    ],
-    proudestMoment:
-      "[Trình bày sản phẩm hoặc nhiệm vụ bạn tâm đắc nhất trong cả 6 bài tập và giải thích lý do.]",
+    overallExperience: "[Cần bổ sung: Cảm nhận chung khi thực hiện Digital Portfolio]",
+    keyTakeaways: ["[Cần bổ sung: Những kiến thức và kỹ năng bạn tâm đắc nhất]"],
+    proudestMoment: "[Cần bổ sung: Nhiệm vụ bạn tâm đắc nhất và lý do]",
     challengesAndLessons: [
       {
-        challenge: "[Khó khăn thực tế 1 bạn gặp phải, ví dụ: lỗi không hiển thị ảnh khi đẩy code hoặc mất thời gian sắp xếp minh chứng cũ]",
-        lesson: "[Cách bạn vượt qua và bài học kinh nghiệm rút ra]"
-      },
-      {
-        challenge: "[Khó khăn thực tế 2, ví dụ: kiểm chứng nguồn tin khi AI đưa trích dẫn không tồn tại]",
-        lesson: "[Cách bạn giải quyết và thay đổi thói quen học tập]"
+        challenge: "[Cần bổ sung: Khó khăn thực tế khi làm Digital Portfolio]",
+        lesson: "[Cần bổ sung: Cách xử lý khó khăn và bài học rút ra]"
       }
     ],
-    futureGrowth:
-      "[Phân tích sự trưởng thành về tư duy công nghệ số và cách bạn sẽ áp dụng các kỹ năng này vào các môn học tiếp theo, làm khóa luận, thực tập hoặc công việc tương lai.]"
+    futureGrowth: "[Cần bổ sung: Sự trưởng thành và cách áp dụng kỹ năng trong tương lai]"
   },
 
   // ---------------- BẢNG RUBRIC TỰ ĐÁNH GIÁ ----------------
