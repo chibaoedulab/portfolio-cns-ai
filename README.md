@@ -6,5 +6,3 @@ Hồ sơ thực hành học phần Nhập môn Công nghệ số và ứng dụn
 - `du-an.html` trình bày sáu bài tập và minh chứng.
 - `tong-ket.html` tổng hợp trải nghiệm và bài học.
 - `xuat-pdf.html` chuẩn bị bản in A4.
-
-Nội dung dùng chung nằm trong `data.js`. Chạy `python -m http.server 3000` tại thư mục repository và mở `http://localhost:3000/` để xem bản cục bộ.
