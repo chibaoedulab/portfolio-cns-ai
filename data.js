@@ -12,7 +12,7 @@ window.PORTFOLIO_DATA = {
     university: "Đại học Khoa học Tự nhiên – Đại học Quốc gia Hà Nội",
     email: "",
     avatar: "assets/images/avatar.jpg",
-    avatarPublished: false,
+    avatarPublished: true,
     tagline: "Hiểu bản chất, kiểm chứng bằng nguồn và lưu lại cách làm.",
     shortBio: "Tôi là Hoàng Chí Bảo, sinh viên ngành Vật Lý Học tại Đại học Khoa học Tự nhiên – Đại học Quốc gia Hà Nội. Qua học phần này, tôi thực hành tổ chức dữ liệu, đọc và đối chiếu nguồn học thuật, hợp tác trực tuyến và sử dụng AI có trách nhiệm. Tôi quan tâm đến cách những kỹ năng đó giúp việc đọc tài liệu và giải thích các bài toán vật lý rõ ràng hơn.",
     interests: ["Đọc và đối chiếu tài liệu vật lý", "Ứng dụng học máy trong vật lý và khoa học vật liệu", "Trình bày kiến thức khoa học bằng hình ảnh"],
@@ -345,7 +345,7 @@ Hãy trình bày riêng phần câu hỏi và phần đáp án để người h�
         }
       ],
       images: [
-        { src: "assets/images/nv5-san-pham-ai.png", published: false, caption: "Infographic hoàn chỉnh về bảo vệ thị lực nơi công sở." },
+        { src: "assets/images/nv5-san-pham-ai.png", published: true, caption: "Infographic hoàn chỉnh về bảo vệ thị lực nơi công sở." },
         { src: "assets/images/nv5-van-ban-gemini.png", caption: "Đầu ra văn bản tiếng Việt ở vòng tinh chỉnh với Gemini." },
         { src: "assets/images/nv5-minh-hoa-ai.png", caption: "Phiên bản minh họa sau khi tinh chỉnh sắc độ và ánh sáng." },
         { src: "assets/images/nv5-ban-nhap-canva.png", caption: "Bản nháp trong Canva, trước khi sửa lỗi sinh chữ." }
@@ -387,7 +387,7 @@ Hãy trình bày riêng phần câu hỏi và phần đáp án để người h�
         }
       ],
       images: [
-        { src: "assets/images/nv6-infographic-dao-duc.png", published: false, caption: "Infographic về chính sách, quy trình, ranh giới đạo đức và năm nguyên tắc cốt lõi." }
+        { src: "assets/images/nv6-infographic-dao-duc.png", published: true, caption: "Infographic về chính sách, quy trình, ranh giới đạo đức và năm nguyên tắc cốt lõi." }
       ],
       attachments: []
     }
