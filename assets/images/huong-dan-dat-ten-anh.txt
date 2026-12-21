@@ -1,0 +1,7 @@
+Ba ảnh cần tải thêm vào thư mục này
+
+- Ảnh chân dung mặc vest (định dạng JPEG) → avatar.jpg
+- bt2bai5-infographic.png → nv5-san-pham-ai.png
+- bt4bai6-infographic.png → nv6-infographic-dao-duc.png
+
+Giữ đúng tên tệp viết thường và phần mở rộng để các ảnh hiện theo đường dẫn đã có trong data.js.

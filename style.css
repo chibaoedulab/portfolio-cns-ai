@@ -1,6 +1,43 @@
 /* =========================================================================
    DIGITAL PORTFOLIO DESIGN SYSTEM (Responsive + Dark/Light + Print A4)
    ========================================================================= */
+@font-face {
+  font-family: "Be Vietnam Pro";
+  src: url("assets/fonts/be-vietnam-pro-400.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Be Vietnam Pro";
+  src: url("assets/fonts/be-vietnam-pro-500.ttf") format("truetype");
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Be Vietnam Pro";
+  src: url("assets/fonts/be-vietnam-pro-600.ttf") format("truetype");
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Be Vietnam Pro";
+  src: url("assets/fonts/be-vietnam-pro-700.ttf") format("truetype");
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Be Vietnam Pro";
+  src: url("assets/fonts/be-vietnam-pro-800.ttf") format("truetype");
+  font-weight: 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("assets/fonts/jetbrains-mono.ttf") format("truetype");
+  font-weight: 100 800;
+  font-display: swap;
+}
+
 :root {
   --bg: #f7f6f2;
   --surface: #ffffff;
@@ -189,6 +226,10 @@ img {
 .btn:hover {
   text-decoration: none;
   transform: translateY(-1px);
+}
+
+.hero-actions .btn {
+  white-space: normal;
 }
 
 .btn-primary {
@@ -776,7 +817,7 @@ tr:last-child td {
 .media-item img {
   width: 100%;
   aspect-ratio: 16 / 10;
-  object-fit: cover;
+  object-fit: contain;
   cursor: zoom-in;
   background: var(--surface-alt);
 }
@@ -1051,9 +1092,8 @@ tr:last-child td {
   border-radius: 10px;
   padding: 1.15rem;
   margin-bottom: 1.25rem;
-  break-inside: avoid-page;
 }
-.print-doc .media-item, .print-doc .callout, .print-doc .principle-card, .print-doc .table-wrap {
+.print-doc .media-item, .print-doc .callout, .print-doc .principle-card {
   break-inside: avoid;
 }
 
@@ -1090,6 +1130,27 @@ tr:last-child td {
   }
   .print-doc [data-box] {
     display: block !important;
+  }
+  .print-doc #prompt-grid {
+    display: block;
+  }
+  .print-doc #prompt-grid > * + * {
+    margin-top: 0.75rem;
+  }
+  .print-doc .table-wrap {
+    overflow: visible;
+  }
+  .print-doc tr {
+    break-inside: avoid;
+  }
+  .print-task > :first-child,
+  .print-doc h2,
+  .print-doc h3,
+  .print-doc h4 {
+    break-after: avoid;
+  }
+  .print-doc .media-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
   .site-header,
   .site-footer,
