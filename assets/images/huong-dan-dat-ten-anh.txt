@@ -5,3 +5,6 @@ Ba ảnh cần tải thêm vào thư mục này
 - bt4bai6-infographic.png → nv6-infographic-dao-duc.png
 
 Giữ đúng tên tệp viết thường và phần mở rộng để các ảnh hiện theo đường dẫn đã có trong data.js.
+
+Sau khi tải ảnh, đặt avatarPublished thành true cho chân dung
+và published thành true cho từng infographic đã có trong data.js.

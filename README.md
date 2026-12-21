@@ -1,12 +1,10 @@
-# Digital Portfolio — Nhập môn Công nghệ số & Ứng dụng AI
+# Digital Portfolio của Hoàng Chí Bảo
 
-## Cách chỉnh sửa nhanh
-1. Chỉ cần mở và chỉnh sửa duy nhất file **`data.js`** bằng Notepad, VS Code hoặc nhờ AI cập nhật nội dung thật của bạn vào file này.
-2. Lưu ảnh chụp minh chứng thật vào thư mục **`assets/images/`** với tên file viết thường, không dấu, không khoảng trắng khớp với đường dẫn trong `data.js`.
-3. Mở file **`index.html`** trên trình duyệt để kiểm tra trước khi tải lên GitHub Pages.
+Hồ sơ thực hành học phần Nhập môn Công nghệ số và ứng dụng Trí tuệ nhân tạo, ngành Vật Lý Học, học kỳ 1 năm học 2026–2027.
 
-## Xuất bản PDF nộp bài
-Mở trang **Xuất PDF (`xuat-pdf.html`)** → bấm **In / Lưu PDF** → chọn *Save as PDF* (bật *Background graphics*).
+- `index.html` giới thiệu sinh viên và mục tiêu học tập.
+- `du-an.html` trình bày sáu bài tập và minh chứng.
+- `tong-ket.html` tổng hợp trải nghiệm và bài học.
+- `xuat-pdf.html` chuẩn bị bản in A4.
 
-## Lưu ý bảo mật trên GitHub Free
-Repository GitHub Pages gói miễn phí ở chế độ công khai (Public). Không đưa mật khẩu, số căn cước, khóa API hoặc thông tin nhạy cảm vào dự án này.
+Nội dung dùng chung nằm trong `data.js`. Chạy `python -m http.server 3000` tại thư mục repository và mở `http://localhost:3000/` để xem bản cục bộ.
