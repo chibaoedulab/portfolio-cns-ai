@@ -13,12 +13,12 @@ window.PORTFOLIO_DATA = {
     email: "",
     avatar: "assets/images/avatar.jpg",
     avatarPublished: true,
-    tagline: "Hiểu bản chất, kiểm chứng bằng nguồn và lưu lại cách làm.",
-    shortBio: "Tôi là Hoàng Chí Bảo, sinh viên ngành Vật Lý Học tại Đại học Khoa học Tự nhiên – Đại học Quốc gia Hà Nội. Qua học phần này, tôi thực hành tổ chức dữ liệu, đọc và đối chiếu nguồn học thuật, hợp tác trực tuyến và sử dụng AI có trách nhiệm. Tôi quan tâm đến cách những kỹ năng đó giúp việc đọc tài liệu và giải thích các bài toán vật lý rõ ràng hơn.",
+    tagline: "Em muốn hiểu vì sao một kết quả đúng và biết cách kiểm tra lại.",
+    shortBio: "Em là Hoàng Chí Bảo, sinh viên năm nhất ngành Vật Lý Học tại Đại học Khoa học Tự nhiên – Đại học Quốc gia Hà Nội. Khi đọc một bài báo vật lý, em thường tự hỏi tác giả đã đi từ dữ liệu đến kết luận như thế nào. Qua học phần này, em tập sắp xếp dữ liệu, đối chiếu tài liệu học thuật, làm việc nhóm trực tuyến và dùng AI có trách nhiệm để đọc tài liệu và giải thích các bài toán vật lý rõ hơn.",
     interests: ["Đọc và đối chiếu tài liệu vật lý", "Ứng dụng học máy trong vật lý và khoa học vật liệu", "Trình bày kiến thức khoa học bằng hình ảnh"],
-    learningGoals: "Tôi muốn xây dựng quy trình học tập có thể kiểm tra lại từ dữ liệu, tài liệu gốc đến kết luận. Khi đọc một bài vật lý hoặc dùng AI để hỗ trợ ôn tập, tôi sẽ ghi rõ câu hỏi, lưu nguồn và tự kiểm tra những bước suy luận quan trọng. Tôi muốn áp dụng thói quen đó vào các bài thực hành và dự án nghiên cứu sau này.",
+    learningGoals: "Khi đọc tài liệu vật lý hay dùng AI để ôn tập, em muốn tập thói quen ghi lại câu hỏi, lưu nguồn và tự kiểm tra từng bước suy luận quan trọng. Sau này, khi làm thực hành hay tham gia nghiên cứu, em có thể lần lại cách đi từ dữ liệu ban đầu đến kết luận.",
     portfolioPurpose:
-      "Tập hợp sáu bài tập thực hành, trình bày quy trình thực hiện và minh chứng của từng nhiệm vụ trong học phần."
+      "Em tập hợp sáu bài thực hành của học phần ở đây. Với mỗi nhiệm vụ, em trình bày cách làm và lưu lại minh chứng để tiện xem lại từng bước."
   },
 
   // ---------------- 6 NHIỆM VỤ (TRANG DỰ ÁN) ----------------
@@ -31,7 +31,7 @@ window.PORTFOLIO_DATA = {
       subtitle: "Máy tính và các thiết bị ngoại vi",
       objective: "Thực hành tạo thư mục, tạo và đổi tên tệp, sao chép, di chuyển, xóa và khôi phục tệp.",
       summary:
-        "Báo cáo thực hành trên Fedora Workstation. Trong Documents, tôi tạo thư mục ThucHanh_HoangChiBao và đổi tên GhiChu.txt thành GhiChuQuanTrong.txt. Tôi tạo thư mục con TaiLieu, chép vào đó một bản GhiChuQuanTrong.txt rồi di chuyển DiChuyen.txt vào thư mục này. Sau đó tôi thực hành đưa bản ghi chú vào Thùng rác, xác nhận thao tác xóa vĩnh viễn với DiChuyen.txt và khôi phục bản ghi chú.",
+        "Trên Fedora Workstation, em mở Documents, tạo thư mục ThucHanh_HoangChiBao và đổi tên GhiChu.txt thành GhiChuQuanTrong.txt. Em tạo thư mục con TaiLieu, chép vào đó một bản GhiChuQuanTrong.txt rồi di chuyển DiChuyen.txt vào thư mục này. Sau đó em thực hành đưa bản ghi chú vào Thùng rác, xác nhận thao tác xóa vĩnh viễn với DiChuyen.txt và khôi phục bản ghi chú.",
       folderTree: `Documents/
 └── ThucHanh_HoangChiBao/
     ├── GhiChuQuanTrong.txt
@@ -47,11 +47,11 @@ window.PORTFOLIO_DATA = {
         { part: "DiChuyen.txt", meaning: "Tên tệp văn bản dùng để minh chứng thao tác di chuyển." }
       ],
       designRationale:
-        "Thư mục riêng gom các tệp thực hành, còn TaiLieu tạo vị trí đích để kiểm tra kết quả hai thao tác. Sao chép giữ một bản ở mỗi thư mục. Di chuyển đưa tệp sang vị trí mới. Cây trên ghi lại trạng thái trước các bước xóa và khôi phục. Tôi dùng tiền tố ThucHanh để nhận biết mục đích và nối họ tên bằng dấu gạch dưới để phân biệt thư mục của từng người. Tên TaiLieu cho biết ngay đây là nơi nhận tệp. Tên DiChuyen ghi rõ thao tác cần kiểm tra, còn GhiChuQuanTrong làm rõ vai trò của tệp mà vẫn giữ định dạng văn bản.",
+        "Em dùng TaiLieu làm thư mục đích để dễ so sánh kết quả của hai thao tác trong thư mục thực hành. Sao chép giữ một bản ở mỗi thư mục. Di chuyển đưa tệp sang vị trí mới. Cây trên ghi lại trạng thái trước các bước xóa và khôi phục. Em dùng tiền tố ThucHanh để nhận biết mục đích và nối họ tên bằng dấu gạch dưới để phân biệt thư mục của từng người. Tên TaiLieu cho biết ngay đây là nơi nhận tệp. Tên DiChuyen ghi rõ thao tác cần kiểm tra, còn GhiChuQuanTrong làm rõ vai trò của tệp mà vẫn giữ định dạng văn bản.",
       reportSections: [
         {
           title: "Các thao tác trên Fedora Workstation",
-          text: "Tôi mở Documents trong trình quản lý tệp, tạo thư mục thực hành và dùng nano để tạo tệp văn bản. Sau khi đổi tên GhiChu.txt, tôi dùng Copy/Paste để giữ GhiChuQuanTrong.txt ở cả hai vị trí. Với DiChuyen.txt, tôi dùng Cut/Paste và kiểm tra tệp chỉ còn trong TaiLieu. Tôi dùng Move to Trash để thử khôi phục ghi chú, còn thao tác Shift+Delete mở hộp thoại xác nhận xóa vĩnh viễn cho tệp di chuyển."
+          text: "Em mở Documents trong trình quản lý tệp, tạo thư mục thực hành và dùng nano để tạo tệp văn bản. Sau khi đổi tên GhiChu.txt, em dùng Copy/Paste để giữ GhiChuQuanTrong.txt ở cả hai vị trí. Với DiChuyen.txt, em dùng Cut/Paste và kiểm tra tệp chỉ còn trong TaiLieu. Em dùng Move to Trash để thử khôi phục ghi chú, còn thao tác Shift+Delete mở hộp thoại xác nhận xóa vĩnh viễn cho tệp di chuyển."
         }
       ],
       images: [
@@ -73,7 +73,7 @@ window.PORTFOLIO_DATA = {
       objective:
         "Tìm và đánh giá tài liệu về ứng dụng AI và học máy trong vật lý lượng tử, vật liệu và vật lý hạt nhân.",
       summary:
-        "Báo cáo chọn các công trình tiêu biểu giai đoạn 2017–2025 về trạng thái lượng tử mạng nơ-ron, học máy lượng tử, khám phá vật liệu tinh thể và học máy trong vật lý hạt nhân. Thư mục và liên kết được rà soát ngày 25/10/2026. Bốn kênh tìm kiếm gồm cơ sở dữ liệu học thuật, tạp chí chuyên ngành, sách chuyên khảo và nguồn mở chính thức. Báo cáo ưu tiên DOI hoặc trang chính thức, đối chiếu bản ghi ở nhà xuất bản và dùng PubMed/PMC khi có bản ghi phù hợp.",
+        "Em chọn các công trình tiêu biểu giai đoạn 2017–2025 về trạng thái lượng tử mạng nơ-ron, học máy lượng tử, khám phá vật liệu tinh thể và học máy trong vật lý hạt nhân. Thư mục và liên kết được rà soát ngày 25/10/2026. Bốn kênh tìm kiếm gồm cơ sở dữ liệu học thuật, tạp chí chuyên ngành, sách chuyên khảo và nguồn mở chính thức. Em ưu tiên DOI hoặc trang chính thức, đối chiếu bản ghi ở nhà xuất bản và dùng PubMed/PMC khi có bản ghi phù hợp.",
       operators: [
         {
           op: "Từ khóa chủ đề",
@@ -112,15 +112,15 @@ window.PORTFOLIO_DATA = {
         ]
       },
       analysis:
-        "A là chuyên môn tác giả, P là nơi xuất bản, M là phương pháp và dữ liệu, C là khả năng truy dẫn và độ lan tỏa, U là mức cập nhật. Mỗi tiêu chí có 1–3 điểm. Hạng A: 13–15, B: 10–12, C: 5–9. Dấu * yêu cầu đọc các nguồn cùng chủ đề để cân bằng diễn giải. Bảng gồm 10 bài báo hoặc góc nhìn, 3 sách và 2 nguồn mở. Báo cáo phân biệt công dụng của từng loại nguồn và dùng điểm để so sánh trong phạm vi bài. Với GNoME, báo cáo đối chiếu hơn 2,2 triệu cấu trúc phát hiện qua tính toán, 381.000 cấu trúc mới trong bao lồi cập nhật, khoảng 421.000 tinh thể ổn định theo tiêu chí tính toán và 736 cấu trúc được thực nghiệm hiện thực hóa độc lập. Phản biện của Cheetham và Seshadri cùng khung Matbench Discovery giúp đặt các con số vào bối cảnh phương pháp, tính mới và khả năng kiểm chứng. Trong vật lý lượng tử, kết quả của Carleo và Troyer về một số mô hình spin cho thấy giá trị của biểu diễn biến phân bằng mạng nơ-ron. Công trình của Schuld và Killoran làm rõ liên hệ với phương pháp kernel, còn nghiên cứu của Gentile minh họa việc học mô hình hệ lượng tử từ dữ liệu thí nghiệm. Phạm vi mô hình và điều kiện kiểm chứng quyết định cách diễn giải mỗi kết quả.",
+        "A là chuyên môn tác giả, P là nơi xuất bản, M là phương pháp và dữ liệu, C là khả năng truy dẫn và độ lan tỏa, U là mức cập nhật. Mỗi tiêu chí có 1–3 điểm. Hạng A: 13–15, B: 10–12, C: 5–9. Dấu * yêu cầu đọc các nguồn cùng chủ đề để cân bằng diễn giải. Bảng gồm 10 bài báo hoặc góc nhìn, 3 sách và 2 nguồn mở. Em phân biệt công dụng của từng loại nguồn và dùng điểm để so sánh trong phạm vi bài. Khi đọc về GNoME, em đối chiếu hơn 2,2 triệu cấu trúc phát hiện qua tính toán, 381.000 cấu trúc mới trong bao lồi cập nhật, khoảng 421.000 tinh thể ổn định theo tiêu chí tính toán và 736 cấu trúc được thực nghiệm hiện thực hóa độc lập. Phản biện của Cheetham và Seshadri cùng khung Matbench Discovery giúp đặt các con số vào bối cảnh phương pháp, tính mới và khả năng kiểm chứng. Trong vật lý lượng tử, kết quả của Carleo và Troyer về một số mô hình spin cho thấy giá trị của biểu diễn biến phân bằng mạng nơ-ron. Công trình của Schuld và Killoran làm rõ liên hệ với phương pháp kernel, còn nghiên cứu của Gentile minh họa việc học mô hình hệ lượng tử từ dữ liệu thí nghiệm. Phạm vi mô hình và điều kiện kiểm chứng quyết định cách diễn giải mỗi kết quả.",
       reportSections: [
         {
           title: "Tìm kiếm thông tin từ bốn loại nguồn",
-          text: "Tôi tra cứu theo chủ đề và kiểm tra bản ghi qua các chỉ mục học thuật. Tôi ưu tiên trang nhà xuất bản để đối chiếu tiêu đề, tác giả, năm, tập và DOI. Ba sách của Tanaka và cộng sự, Schütt và cộng sự, và Garikipati giúp xây dựng kiến thức nền với các trọng tâm khác nhau. Materials Project cho phép truy cập dữ liệu cấu trúc, còn bài của U.S. Department of Energy giúp định vị ứng dụng học máy trong vật lý hạt nhân."
+          text: "Em tra cứu theo chủ đề và kiểm tra bản ghi qua các chỉ mục học thuật. Em ưu tiên trang nhà xuất bản để đối chiếu tiêu đề, tác giả, năm, tập và DOI. Ba sách của Tanaka và cộng sự, Schütt và cộng sự, và Garikipati giúp xây dựng kiến thức nền với các trọng tâm khác nhau. Materials Project cho phép truy cập dữ liệu cấu trúc, còn bài của U.S. Department of Energy giúp định vị ứng dụng học máy trong vật lý hạt nhân."
         },
         {
           title: "Trình tự đọc và kiểm chứng",
-          text: "Tôi bắt đầu với tổng quan của Mehta hoặc Carleo, rồi tìm bài nghiên cứu gốc phù hợp với câu hỏi và đọc các đánh giá độc lập. Với GNoME, tôi đặt kết quả sàng lọc cạnh bài phản biện và benchmark độ ổn định tinh thể. Khi dùng kho dữ liệu, tôi ghi phiên bản và ngày truy cập. Khi dùng bài giới thiệu, tôi lần về nghiên cứu gốc để kiểm tra bằng chứng."
+          text: "Em bắt đầu với tổng quan của Mehta hoặc Carleo, rồi tìm bài nghiên cứu gốc phù hợp với câu hỏi và đọc các đánh giá độc lập. Với GNoME, em đặt kết quả sàng lọc cạnh bài phản biện và benchmark độ ổn định tinh thể. Khi dùng kho dữ liệu, em ghi phiên bản và ngày truy cập. Khi dùng bài giới thiệu, em lần về nghiên cứu gốc để kiểm tra bằng chứng."
         }
       ],
       images: [],
@@ -138,7 +138,7 @@ window.PORTFOLIO_DATA = {
       objective:
         "Thử ba mức độ chi tiết của prompt và đánh giá ảnh hưởng đến chất lượng câu trả lời của ChatGPT.",
       summary:
-        "Ba tác vụ gồm tóm tắt mục 8.1–8.3 của chương Photosynthesis trong Biology 2e (OpenStax), giải thích hiệu ứng nhà kính và tạo câu hỏi ôn tập quang hợp. Mỗi tác vụ được thử với prompt cơ bản, cải tiến và nâng cao. Phần so sánh giữ đủ ba mức thực nghiệm.",
+        "Em thử ba tác vụ gồm tóm tắt mục 8.1–8.3 của chương Photosynthesis trong Biology 2e (OpenStax), giải thích hiệu ứng nhà kính và tạo câu hỏi ôn tập quang hợp. Với từng tác vụ, em so sánh kết quả ở cả ba mức prompt cơ bản, cải tiến và nâng cao.",
       promptComparison: {
         toolUsed: "ChatGPT",
         initialPrompt: `Tác vụ 1 — Tóm tắt quang hợp
@@ -233,12 +233,12 @@ Hãy trình bày riêng phần câu hỏi và phần đáp án để người h�
           "Few-shot prompting: đưa ví dụ phân loại câu hỏi theo mức độ"
         ],
         mechanismAnalysis:
-          "Vai trò và đối tượng học tập định hướng cách ChatGPT diễn đạt. Chia nhiệm vụ thành tiêu chí cụ thể giúp mô hình tập trung vào nội dung bắt buộc, còn ví dụ phân loại làm rõ kiểu câu hỏi cần tạo. Chỉ dẫn bám tài liệu giới hạn phạm vi tóm tắt. Báo cáo lưu ý kiểm tra tính chính xác của đầu ra và chọn mức chi tiết phù hợp với việc ôn nhanh hay học sâu."
+          "Khi em nêu rõ vai trò và đối tượng học, ChatGPT điều chỉnh cách giải thích. Việc chia nhỏ yêu cầu giúp mô hình tập trung vào từng ý bắt buộc. Ví dụ phân loại giúp làm rõ dạng câu hỏi, còn yêu cầu bám sát tài liệu giúp giới hạn phần tóm tắt. Em vẫn cần kiểm tra độ chính xác của câu trả lời và chọn mức chi tiết phù hợp với lúc ôn nhanh hay học sâu."
       },
       reportSections: [
         {
           title: "Thử nghiệm và so sánh kết quả",
-          text: "Ở tác vụ tóm tắt, tôi xem nội dung, bố cục, thuật ngữ, liên hệ giữa pha sáng và chu trình Calvin và khả năng dùng để ôn tập. Ở tác vụ hiệu ứng nhà kính, tôi so cách giải thích cơ chế bốn bước, vai trò của CO₂, CH₄ và hơi nước, ví dụ dẫn nhập và bảng tổng kết. Ở tác vụ ôn tập, tôi xem dạng câu hỏi, phạm vi kiến thức, độ khó, đáp án và phần giải thích. Khi chỉ cần ôn nhanh, tôi ưu tiên câu trả lời ngắn. Khi cần luyện vận dụng, tôi dùng prompt phân rõ nhận biết, thông hiểu và vận dụng."
+          text: "Ở tác vụ tóm tắt, em xem nội dung, bố cục, thuật ngữ, liên hệ giữa pha sáng và chu trình Calvin và khả năng dùng để ôn tập. Ở tác vụ hiệu ứng nhà kính, em so cách giải thích cơ chế bốn bước, vai trò của CO₂, CH₄ và hơi nước, ví dụ dẫn nhập và bảng tổng kết. Ở tác vụ ôn tập, em xem dạng câu hỏi, phạm vi kiến thức, độ khó, đáp án và phần giải thích. Khi chỉ cần ôn nhanh, em ưu tiên câu trả lời ngắn. Khi cần luyện vận dụng, em dùng prompt phân rõ nhận biết, thông hiểu và vận dụng."
         }
       ],
       images: [
@@ -265,7 +265,7 @@ Hãy trình bày riêng phần câu hỏi và phần đáp án để người h�
       objective:
         "Tổ chức các bước khởi tạo, phân công, chia sẻ tài nguyên và phản hồi trong dự án nhóm EzStudy.",
       summary:
-        "EzStudy là dự án phần mềm quản lý học tập cho sinh viên. Báo cáo cá nhân ghi lại giai đoạn khởi tạo và phối hợp tháng 11/2026. Tôi chủ động mời nhóm thảo luận, đề xuất Trello, chia sẻ tài liệu và chỉ ra vì sao đường dẫn tệp trên máy cá nhân không mở được từ máy khác.",
+        "EzStudy là dự án phần mềm quản lý học tập cho sinh viên. Em ghi lại giai đoạn khởi tạo và phối hợp tháng 11/2026. Em chủ động mời nhóm thảo luận, đề xuất Trello, chia sẻ tài liệu và chỉ ra vì sao đường dẫn tệp trên máy cá nhân không mở được từ máy khác.",
       collaboration: {
         toolName: "Trello, Discord, Google Docs và Google Drive",
         teamSize: "5 thành viên theo tên tệp phân công",
@@ -289,16 +289,16 @@ Hãy trình bày riêng phần câu hỏi và phần đáp án để người h�
           ]
         },
         optimizationAnalysis:
-          "Trello là nơi theo dõi đầu việc, Discord dùng để nhắc và hỏi nhanh, Docs dùng cùng chỉnh sửa và Drive dùng lưu tài nguyên. Bài báo cáo đề xuất ghi rõ người phụ trách, hạn và mốc cập nhật trên thẻ, nêu vị trí và kết quả mong muốn khi góp ý, lưu lịch sử chỉnh sửa và thử quyền truy cập từ phía người nhận. Tôi dùng bảng để thấy đầu việc còn thiếu và dùng lịch sử Docs để xác nhận thay đổi nội dung. Khi trao đổi trực tiếp, tôi dùng phòng thoại để làm rõ vấn đề và giữ nội dung cần kiểm tra trong tin nhắn hoặc tài liệu chung."
+          "Trello là nơi theo dõi đầu việc, Discord dùng để nhắc và hỏi nhanh, Docs dùng cùng chỉnh sửa và Drive dùng lưu tài nguyên. Em đề xuất ghi rõ người phụ trách, hạn và mốc cập nhật trên thẻ, nêu vị trí và kết quả mong muốn khi góp ý, lưu lịch sử chỉnh sửa và thử quyền truy cập từ phía người nhận. Em dùng bảng để thấy đầu việc còn thiếu và dùng lịch sử Docs để xác nhận thay đổi nội dung. Khi trao đổi trực tiếp, em dùng phòng thoại để làm rõ vấn đề và giữ nội dung cần kiểm tra trong tin nhắn hoặc tài liệu chung."
       },
       reportSections: [
         {
-          title: "Ba khó khăn và cách tôi xử lí",
-          text: "Khi nhóm chưa rõ bước bắt đầu, tôi giải thích mục tiêu dự án và đề xuất gom đầu việc vào Trello. Khi có ý kiến khác nhau về tài liệu, tôi đề nghị quay lại đúng mục đang bàn và xác nhận bằng bản đã chỉnh sửa. Khi một tệp được chia sẻ bằng đường dẫn trên máy cá nhân, tôi chỉ ra nguyên nhân và rút ra cách làm cho lần sau: thử mở tài nguyên với quyền của người nhận hoặc gửi đủ gói tệp."
+          title: "Ba khó khăn và cách em xử lí",
+          text: "Khi nhóm chưa rõ bước bắt đầu, em giải thích mục tiêu dự án và đề xuất gom đầu việc vào Trello. Khi có ý kiến khác nhau về tài liệu, em đề nghị quay lại đúng mục đang bàn và xác nhận bằng bản đã chỉnh sửa. Khi một tệp được chia sẻ bằng đường dẫn trên máy cá nhân, em chỉ ra nguyên nhân và rút ra cách làm cho lần sau: thử mở tài nguyên với quyền của người nhận hoặc gửi đủ gói tệp."
         },
         {
           title: "Quản lí tài nguyên và tự đánh giá",
-          text: "Nhóm tách ứng dụng khỏi tài liệu báo cáo và biểu mẫu, dùng tên tệp có nội dung và phiên bản. Để theo dõi đóng góp, tôi cần lưu mốc cập nhật, gắn nhận xét vào đúng vị trí trong Docs và ghi lại kết quả chạy của từng ca thử. Minh chứng về thư mục và trạng thái Trello giúp xác định được giai đoạn làm việc."
+          text: "Nhóm tách ứng dụng khỏi tài liệu báo cáo và biểu mẫu, dùng tên tệp có nội dung và phiên bản. Để theo dõi đóng góp, em cần lưu mốc cập nhật, gắn nhận xét vào đúng vị trí trong Docs và ghi lại kết quả chạy của từng ca thử. Minh chứng về thư mục và trạng thái Trello giúp xác định được giai đoạn làm việc."
         }
       ],
       images: [
@@ -332,16 +332,16 @@ Hãy trình bày riêng phần câu hỏi và phần đáp án để người h�
           "Rà lại bản nháp, sửa lỗi như “màng phím nước mắt”, “tầm mặt”, “ánh sáng phồng” và “20 địa vị”. Chọn bảng màu, chỉnh kích thước chữ, khoảng trắng và căn lề cho bản cuối."
         ],
         aiRoleReflection:
-          "Báo cáo tự ước tính khoảng 40% khối lượng là nguyên liệu và khung do AI hỗ trợ, khoảng 60% là phần định hướng, đối chiếu thông tin, hiệu đính và hoàn thiện của cá nhân. Gemini giúp phát triển từ dàn ý đến thuật ngữ. Công cụ tạo ảnh giúp có hình minh họa nhất quán. Canva AI giúp dựng khung nhưng cần kiểm tra kỹ dấu và nội dung tiếng Việt. Báo cáo cũng nêu ba rủi ro cần kiểm soát: thông tin sức khỏe sai, bản quyền và tính minh bạch, cùng sự đồng dạng khi lạm dụng mẫu tự động. Trong bước đối chiếu, tôi rà lại quy tắc 20-20-20, các thông số thể hiện trong bài như 6 mét và 20 giây sau mỗi 20 phút, khoảng cách màn hình 50–65 cm và góc nhìn 15–20 độ, cùng thuật ngữ về màng phim nước mắt và vi chất. Tôi chỉnh lại phần chữ trong Canva và chọn cách ghi thông số dễ đọc trên ấn phẩm."
+          "Em ước tính khoảng 40% khối lượng là nguyên liệu và khung do AI hỗ trợ, khoảng 60% là phần định hướng, đối chiếu thông tin, hiệu đính và hoàn thiện do em thực hiện. Gemini giúp phát triển từ dàn ý đến thuật ngữ. Công cụ tạo ảnh giúp có hình minh họa nhất quán. Canva AI giúp dựng khung nhưng cần kiểm tra kỹ dấu và nội dung tiếng Việt. Em cũng nhận thấy ba rủi ro cần kiểm soát: thông tin sức khỏe sai, bản quyền và tính minh bạch, cùng sự đồng dạng khi lạm dụng mẫu tự động. Trong bước đối chiếu, em rà lại quy tắc 20-20-20, các thông số thể hiện trong bài như 6 mét và 20 giây sau mỗi 20 phút, khoảng cách màn hình 50–65 cm và góc nhìn 15–20 độ, cùng thuật ngữ về màng phim nước mắt và vi chất. Em chỉnh lại phần chữ trong Canva và chọn cách ghi thông số dễ đọc trên ấn phẩm."
       },
       reportSections: [
         {
           title: "Hai vòng tinh chỉnh nội dung và hình ảnh",
-          text: "Với Gemini, tôi bắt đầu từ đề bài cho một infographic gồm tiêu đề, năm mục ngắn và câu kêu gọi hành động. Gemini trả về năm thói quen với cách diễn đạt phổ thông. Vòng tiếp theo giúp tôi gọi tên cụ thể màng phim nước mắt, khoảng cách công thái học, kiểm soát quang học và lutein, zeaxanthin. Với ảnh, bản đầu giúp chốt nhân vật đeo kính và bối cảnh bàn làm việc, còn bản sau chỉnh ánh sáng và màu để hòa vào nền. Tôi đưa các phần vào Canva và chỉnh lại bố cục sau khi rà bản xuất thử."
+          text: "Với Gemini, em bắt đầu từ đề bài cho một infographic gồm tiêu đề, năm mục ngắn và câu kêu gọi hành động. Gemini trả về năm thói quen với cách diễn đạt phổ thông. Vòng tiếp theo giúp em gọi tên cụ thể màng phim nước mắt, khoảng cách công thái học, kiểm soát quang học và lutein, zeaxanthin. Với ảnh, bản đầu giúp chốt nhân vật đeo kính và bối cảnh bàn làm việc, còn bản sau chỉnh ánh sáng và màu để hòa vào nền. Em đưa các phần vào Canva và chỉnh lại bố cục sau khi rà bản xuất thử."
         },
         {
           title: "So sánh và phân tích hiệu quả các công cụ AI",
-          text: "Gemini giúp dựng khung nội dung nhanh, nhưng đầu ra ban đầu có giọng phổ thông. Công cụ tạo ảnh giúp đồng bộ phong cách, còn màu và chi tiết nhỏ cần tinh chỉnh. Canva AI thuận tiện cho dàn trang và tách nền, nhưng bản nháp xuất hiện lỗi tiếng Việt như “Căn bằng” và “ánh sáng phồng”. Tôi dành phần biên tập để kiểm chứng nội dung sức khỏe, sửa lỗi chữ và hoàn thiện cách trình bày."
+          text: "Gemini giúp dựng khung nội dung nhanh, nhưng đầu ra ban đầu có giọng phổ thông. Công cụ tạo ảnh giúp đồng bộ phong cách, còn màu và chi tiết nhỏ cần tinh chỉnh. Canva AI thuận tiện cho dàn trang và tách nền, nhưng bản nháp xuất hiện lỗi tiếng Việt như “Căn bằng” và “ánh sáng phồng”. Em dành phần biên tập để kiểm chứng nội dung sức khỏe, sửa lỗi chữ và hoàn thiện cách trình bày."
         }
       ],
       images: [
@@ -361,7 +361,7 @@ Hãy trình bày riêng phần câu hỏi và phần đáp án để người h�
       objective:
         "Phân tích cách dùng AI trong học thuật và xây dựng sáu nguyên tắc cá nhân có hành động cụ thể.",
       summary:
-        "Báo cáo đối chiếu cách tiếp cận mà bài ghi nhận ở NEU, ĐHQGHN và RMIT Việt Nam về phạm vi cho phép, bảo mật và khai báo. Bài thử nghiệm dùng Google Gemini ở mức hỗ trợ có điều kiện cho tiểu luận Kinh tế học lao động. Vòng đầu gợi ý ba nhóm tác động và dàn ý bốn phần. Vòng sau gợi ý ba rủi ro và từ khóa để tự tra cứu: chi phí kiểm chứng, đồng dạng tư duy và mất cơ hội rèn kỹ năng. Theo báo cáo, tác giả tự tra công trình gốc, thu thập dữ liệu Việt Nam, viết lập luận và khai báo công cụ, mục đích hỗ trợ trong phụ lục.",
+        "Em so sánh các quy định được nêu trong báo cáo của em về NEU, ĐHQGHN và RMIT Việt Nam về phạm vi cho phép, bảo mật và khai báo. Em thử dùng Google Gemini ở mức hỗ trợ có điều kiện cho tiểu luận Kinh tế học lao động. Vòng đầu gợi ý ba nhóm tác động và dàn ý bốn phần. Vòng sau gợi ý ba rủi ro và từ khóa để tự tra cứu: chi phí kiểm chứng, đồng dạng tư duy và mất cơ hội rèn kỹ năng. Em tự tra công trình gốc, thu thập dữ liệu Việt Nam, viết lập luận và khai báo công cụ, mục đích hỗ trợ trong phụ lục.",
       principles: [
         { title: "Làm chủ tư duy", desc: "Tự đọc đề, phác thảo câu hỏi và dàn ý trước khi mở AI. Tự làm phần lập luận và bài tập nền tảng." },
         { title: "Minh bạch tuyệt đối", desc: "Lưu nhật ký các prompt chính và ghi mức độ, mục đích sử dụng AI trong phụ lục bài nộp." },
@@ -371,19 +371,19 @@ Hãy trình bày riêng phần câu hỏi và phần đáp án để người h�
         { title: "Tuân thủ ngữ cảnh", desc: "Xem mức độ cho phép trong đề cương từng học phần và hỏi giảng viên khi quy định chưa rõ." }
       ],
       policyLinkAndSolutions:
-        "Báo cáo dùng mô hình Đỏ – Vàng – Xanh của NEU để minh họa cách phân phạm vi sử dụng AI theo dạng đánh giá, mô tả cách ĐHQGHN đưa AI vào học tập dưới sự giám sát của người học và nêu yêu cầu ghi nhận vai trò AI trong phần đối chiếu với RMIT Việt Nam. Bài đề xuất một mẫu khai báo thống nhất và hướng dẫn thẩm định đầu ra từ năm nhất. Khi AI gợi ý trích dẫn, tra bài gốc hoặc văn bản chính thức trước khi dùng. Khi phạm vi sử dụng chưa rõ, đọc đề cương, hỏi giảng viên và ghi lại prompt cùng phần đóng góp của mình. Infographic tóm lược năm nguyên tắc và bốn bước dùng AI, còn bộ nguyên tắc trong báo cáo có thêm điều tuân thủ ngữ cảnh. Tôi vận dụng nguyên tắc này bằng cách khai báo công cụ, phạm vi hỗ trợ và phần công việc do mình thực hiện trong phụ lục tiểu luận.",
+        "Em dùng mô hình Đỏ – Vàng – Xanh của NEU để minh họa cách phân phạm vi sử dụng AI theo dạng đánh giá, mô tả cách ĐHQGHN đưa AI vào học tập dưới sự giám sát của người học và nêu yêu cầu ghi nhận vai trò AI trong phần đối chiếu với RMIT Việt Nam. Em đề xuất một mẫu khai báo thống nhất và hướng dẫn thẩm định đầu ra từ năm nhất. Khi AI gợi ý trích dẫn, em tra bài gốc hoặc văn bản chính thức trước khi dùng. Khi phạm vi sử dụng chưa rõ, em đọc đề cương, hỏi giảng viên và ghi lại prompt cùng phần đóng góp của em. Infographic tóm lược năm nguyên tắc và bốn bước dùng AI, còn bộ nguyên tắc trong báo cáo có thêm điều tuân thủ ngữ cảnh. Em vận dụng nguyên tắc này bằng cách khai báo công cụ, phạm vi hỗ trợ và phần công việc do em thực hiện trong phụ lục tiểu luận.",
       reportSections: [
         {
           title: "Nghiên cứu và phân tích chính sách sử dụng AI trong học thuật",
-          text: "Tôi đối chiếu các cách tiếp cận được trình bày trong báo cáo: phân tầng Đỏ – Vàng – Xanh của NEU, tích hợp AI dưới sự giám sát của người học ở ĐHQGHN và yêu cầu ghi nhận vai trò AI trong phần về RMIT Việt Nam. Qua đó, tôi đề xuất dùng mẫu khai báo thống nhất và hướng dẫn kiểm chứng đầu ra ngay từ năm nhất."
+          text: "Em đối chiếu các cách tiếp cận được trình bày trong báo cáo: phân tầng Đỏ – Vàng – Xanh của NEU, tích hợp AI dưới sự giám sát của người học ở ĐHQGHN và yêu cầu ghi nhận vai trò AI trong phần về RMIT Việt Nam. Qua đó, em đề xuất dùng mẫu khai báo thống nhất và hướng dẫn kiểm chứng đầu ra ngay từ năm nhất."
         },
         {
           title: "Quy trình đánh giá, chỉnh sửa và tích hợp đầu ra của AI",
-          text: "Tiểu luận của tôi đặt câu hỏi AI tạo sinh ảnh hưởng thế nào đến năng suất lao động tri thức và yêu cầu tái cấu trúc kỹ năng của sinh viên Kinh tế – Quản trị tại Việt Nam. Ở lượt đầu, tôi yêu cầu Gemini ở Mức Vàng gợi ý khung lý thuyết và dàn ý bốn phần. Công cụ đề xuất ba hiệu ứng: gia tăng năng suất biên, thu hẹp khoảng cách kỹ năng và dịch chuyển cơ cấu nhiệm vụ. Ở lượt hai, tôi yêu cầu AI nêu ba rủi ro kèm từ khóa tra cứu. Các gợi ý gồm chi phí kiểm chứng ẩn (AI hallucination verification cost), sự đồng dạng đầu ra (algorithmic monoculture) và xói mòn kỹ năng của người mới (deskilling knowledge workers). Tôi lần về các công trình về nhiệm vụ lao động của Autor và cộng sự và nghiên cứu năng suất AI của Brynjolfsson và cộng sự. Tôi dùng báo cáo thị trường lao động Việt Nam và chuẩn đầu ra ngành để viết phần bối cảnh Việt Nam, rồi tự xây dựng các ví dụ về lập kế hoạch kinh doanh và nghiên cứu thị trường. Phụ lục ghi công cụ, mục đích và phần việc do tôi thực hiện."
+          text: "Tiểu luận của em đặt câu hỏi AI tạo sinh ảnh hưởng thế nào đến năng suất lao động tri thức và yêu cầu tái cấu trúc kỹ năng của sinh viên Kinh tế – Quản trị tại Việt Nam. Ở lượt đầu, em yêu cầu Gemini ở Mức Vàng gợi ý khung lý thuyết và dàn ý bốn phần. Công cụ đề xuất ba hiệu ứng: gia tăng năng suất biên, thu hẹp khoảng cách kỹ năng và dịch chuyển cơ cấu nhiệm vụ. Ở lượt hai, em yêu cầu AI nêu ba rủi ro kèm từ khóa tra cứu. Các gợi ý gồm chi phí kiểm chứng ẩn (AI hallucination verification cost), sự đồng dạng đầu ra (algorithmic monoculture) và xói mòn kỹ năng của người mới (deskilling knowledge workers). Em lần về các công trình về nhiệm vụ lao động của Autor và cộng sự và nghiên cứu năng suất AI của Brynjolfsson và cộng sự. Em dùng báo cáo thị trường lao động Việt Nam và chuẩn đầu ra ngành để viết phần bối cảnh Việt Nam, rồi tự xây dựng các ví dụ về lập kế hoạch kinh doanh và nghiên cứu thị trường. Phụ lục ghi công cụ, mục đích và phần việc do em thực hiện."
         },
         {
           title: "Ranh giới giữa hỗ trợ hợp lý và gian lận học thuật",
-          text: "Tôi có thể dùng AI để gợi ý dàn ý, tóm tắt tài liệu đã chọn và rà ngôn ngữ theo quy định môn học. Tôi tự viết lập luận, kiểm tra tài liệu tham khảo và khai báo vai trò của AI. Cách làm này giúp giảm rủi ro ảo giác trích dẫn, bảo vệ quyền tác giả và giữ cơ hội rèn kỹ năng đọc hiểu, tổng hợp và phản biện."
+          text: "Em có thể dùng AI để gợi ý dàn ý, tóm tắt tài liệu đã chọn và rà ngôn ngữ theo quy định môn học. Em tự viết lập luận, kiểm tra tài liệu tham khảo và khai báo vai trò của AI. Cách làm này giúp giảm rủi ro ảo giác trích dẫn, bảo vệ quyền tác giả và giữ cơ hội rèn kỹ năng đọc hiểu, tổng hợp và phản biện."
         }
       ],
       images: [
@@ -395,40 +395,28 @@ Hãy trình bày riêng phần câu hỏi và phần đáp án để người h�
 
   // ---------------- TRANG TỔNG KẾT & ĐÁNH GIÁ BẢN THÂN ----------------
   reflection: {
-    overallExperience: "Nhìn lại sáu nhiệm vụ, tôi thấy mình dần hình thành một quy trình học có thể kiểm tra lại. Tôi bắt đầu từ việc đặt tên tệp và giữ dấu vết thao tác. Khi chuyển sang tìm tài liệu, thử prompt hoặc làm việc nhóm, tôi tiếp tục đặt câu hỏi về nguồn gốc thông tin và cách xác nhận kết quả. Việc tập hợp các bài vào portfolio giúp tôi thấy rõ kỹ năng nào có thể dùng lại trong học tập Vật Lý Học.",
+    overallExperience: "Lúc làm bài đầu tiên, em chỉ cần mở hai thư mục để kiểm tra xem một tệp đã được sao chép hay di chuyển. Đến bài tìm tài liệu, việc kiểm tra khó hơn nhiều. Em phải đọc lại bài gốc để hiểu một con số được tính như thế nào. Khi thử prompt và làm việc nhóm, em cũng thấy cần lưu lại câu hỏi, nguồn và từng lần chỉnh sửa. Nhìn lại sáu bài, em thấy thói quen ấy rất cần cho việc học vật lý.",
     keyTakeaways: [
-      "Tôi học cách tổ chức thư mục và đặt tên nhất quán để tìm lại dữ liệu, bản ghi chú và phiên bản tài liệu khi cần.",
-      "Khi đọc một nghiên cứu, tôi đối chiếu DOI, tác giả, phương pháp và giới hạn của bằng chứng. Tôi cũng tìm các bài phản biện để cân nhắc cách diễn giải kết quả.",
-      "Tôi viết prompt theo mục tiêu, phạm vi và định dạng cụ thể, rồi chỉnh sửa và kiểm tra câu trả lời trước khi đưa vào bài làm.",
-      "Khi làm việc nhóm, tôi ghi rõ đầu việc và cách xác nhận kết quả, đồng thời thử quyền truy cập theo góc nhìn của người nhận."
+      "Em đặt tên tệp theo cùng một quy tắc và chia thư mục để dễ tìm lại dữ liệu, ghi chú và từng phiên bản tài liệu.",
+      "Khi đọc một công trình, em kiểm tra DOI và tên tác giả, rồi xem phương pháp cho phép kết luận đến đâu. Em đọc thêm bài phản biện để hiểu những cách diễn giải khác.",
+      "Trước khi viết prompt, em xác định mục tiêu, phạm vi và cách trình bày kết quả. Em kiểm tra và chỉnh lại câu trả lời trước khi dùng trong bài.",
+      "Khi làm việc nhóm, em ghi rõ từng đầu việc và cách kiểm tra kết quả. Với tài liệu dùng chung, em thử mở tệp với quyền của người nhận."
     ],
-    proudestMoment: "Tôi ấn tượng nhất với NV2 vì đây là nhiệm vụ gắn trực tiếp với ngành của mình. Đọc báo cáo GNoME cùng bài phản biện và khung Matbench Discovery giúp tôi phân biệt cấu trúc được dự đoán bằng tính toán, độ ổn định theo tiêu chí của mô hình và kết quả đã được kiểm chứng bằng thực nghiệm. Tôi muốn giữ cách đọc đối chiếu này khi xem các công bố vật lý khác.",
+    proudestMoment: "Em tâm đắc nhất với NV2 vì bài này gần với ngành em học. Khi đọc báo cáo GNoME cùng bài phản biện và khung Matbench Discovery, em mới thấy cần phân biệt ba điều. Cấu trúc nào được dự đoán bằng tính toán? Cấu trúc nào đạt tiêu chí ổn định của mô hình? Những kết quả nào đã được kiểm chứng bằng thực nghiệm? Em muốn giữ cách đặt câu hỏi này khi đọc các công bố vật lý khác.",
     challengesAndLessons: [
       {
-        challenge: "Trong EzStudy, một đường dẫn tệp trên máy cá nhân không mở được từ máy của thành viên khác.",
-        lesson: "Tôi chỉ ra nguyên nhân trong trao đổi nhóm và rút ra cách làm cho lần sau: kiểm tra quyền truy cập với người nhận hoặc gửi đủ gói tệp dùng chung."
+        challenge: "Trong nhóm EzStudy, một bạn không mở được tệp vì đường dẫn chỉ dùng được trên máy cá nhân của người gửi.",
+        lesson: "Sau khi giải thích nguyên nhân với nhóm, em rút ra kinh nghiệm là cần thử mở tệp với quyền của người nhận hoặc gửi đủ cả gói tệp."
       },
       {
-        challenge: "Bản nháp infographic có lỗi sinh chữ như “màng phím nước mắt” và “ánh sáng phồng”.",
-        lesson: "Tôi rà lại văn bản sau khi dàn trang, đối chiếu thuật ngữ và thông số rồi hiệu đính bản xuất."
+        challenge: "Bản nháp infographic có những cụm từ bị viết sai như “màng phím nước mắt” và “ánh sáng phồng”.",
+        lesson: "Sau khi dàn trang, em đọc lại từng dòng, đối chiếu thuật ngữ và thông số rồi sửa cả những lỗi còn sót trên bản xuất."
       },
       {
-        challenge: "Prompt nâng cao cho câu trả lời có hệ thống nhưng dài hơn nhu cầu ôn nhanh.",
-        lesson: "Tôi chọn mức chi tiết theo việc cần làm. Khi ôn nhanh, tôi yêu cầu tóm tắt ngắn. Khi học sâu, tôi dùng bảng, câu hỏi vận dụng và lời giải."
+        challenge: "Câu trả lời từ prompt nâng cao có bố cục rõ ràng nhưng quá dài để ôn nhanh.",
+        lesson: "Khi cần nhớ lại ý chính, em yêu cầu một bản tóm tắt ngắn. Khi muốn hiểu sâu hơn, em dùng bảng tổng hợp, câu hỏi vận dụng và lời giải."
       }
     ],
-    futureGrowth: "Trong các bài thực hành vật lý, tôi muốn tách dữ liệu gốc, ghi chú thí nghiệm và kết quả xử lý, đồng thời lưu nguồn và phiên bản để người khác có thể lần lại. Khi dùng AI để gợi ý từ khóa, giải thích thuật ngữ hoặc rà cách trình bày, tôi sẽ tự kiểm tra lập luận, đối chiếu với nguồn gốc và ghi rõ phần công cụ hỗ trợ."
-  },
-
-  // ---------------- BẢNG RUBRIC TỰ ĐÁNH GIÁ ----------------
-  rubricItems: [
-    { id: 1, name: "Thiết kế & cấu trúc Portfolio", max: 3 },
-    { id: 2, name: "NV1: Quản lý tệp và thư mục", max: 1 },
-    { id: 3, name: "NV2: Tìm kiếm & đánh giá thông tin", max: 1 },
-    { id: 4, name: "NV3: Viết Prompt hiệu quả", max: 1 },
-    { id: 5, name: "NV4: Hợp tác trực tuyến", max: 1 },
-    { id: 6, name: "NV5: Sáng tạo nội dung với AI", max: 1 },
-    { id: 7, name: "NV6: AI có trách nhiệm", max: 1 },
-    { id: 8, name: "Tổng kết và đánh giá bản thân", max: 1 }
-  ]
+    futureGrowth: "Trong các buổi thực hành vật lý sắp tới, em muốn lưu riêng dữ liệu gốc, ghi chú thí nghiệm và kết quả xử lý. Em sẽ ghi rõ nguồn và phiên bản để người khác có thể kiểm tra lại cách làm. Nếu dùng AI để tìm từ khóa, giải thích thuật ngữ hoặc rà cách trình bày, em sẽ đối chiếu với tài liệu gốc, tự kiểm tra lập luận và ghi rõ phần AI đã hỗ trợ."
+  }
 };

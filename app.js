@@ -179,7 +179,7 @@
           <h1>${esc(p.fullName)}</h1>
           <div class="hero-meta">
             ${esc(p.major)} · ${esc(p.university)}<br />
-            ${esc(DATA.academicTerm)}${p.studentId ? " · " + esc(p.studentId) : ""}${p.email ? `<br /><a href="mailto:${esc(p.email)}">${esc(p.email)}</a>` : ""}
+            ${esc(DATA.academicTerm)}${p.studentId ? ` · MSSV <span class="student-id">${esc(p.studentId)}</span>` : ""}${p.email ? `<br /><a href="mailto:${esc(p.email)}">${esc(p.email)}</a>` : ""}
           </div>
           <p class="hero-bio">${esc(p.shortBio)}</p>
           <div class="hero-actions">
@@ -289,7 +289,7 @@
               <tbody>
                 ${task.operators.map((o) => `
                   <tr>
-                    <td><code class="inline-code">${esc(o.op)}</code></td>
+                    <td><strong>${esc(o.op)}</strong></td>
                     <td>${esc(o.purpose)}</td>
                     <td>${esc(o.queryExample)}</td>
                   </tr>
@@ -587,61 +587,11 @@
         <p>${esc(r.futureGrowth)}</p>
       </section>
 
-      <section class="section-block card no-print">
-        <h3>Bảng tự rà soát theo Rubric (công cụ nội bộ để kiểm tra trước khi nộp)</h3>
-        <p style="margin-bottom:0.75rem;">Chọn mức độ bạn tự đánh giá cho từng tiêu chí (Mức 1 = 25%, Mức 2 = 50%, Mức 3 = 75%, Mức 4 = 100% điểm tối đa) để ước lượng nhanh chất lượng bài làm.</p>
-        <div class="table-wrap">
-          <table>
-            <thead><tr><th>STT</th><th>Tiêu chí đánh giá</th><th>Điểm tối đa</th><th>Mức tự chọn</th><th>Điểm ước tính</th></tr></thead>
-            <tbody id="rubric-body">
-              ${DATA.rubricItems.map((item) => `
-                <tr>
-                  <td>${item.id}</td>
-                  <td>${esc(item.name)}</td>
-                  <td>${item.max}</td>
-                  <td>
-                    <select class="score-select" data-max="${item.max}" data-id="${item.id}">
-                      <option value="">Chưa chọn</option>
-                      <option value="0.25">Mức 1</option>
-                      <option value="0.5">Mức 2</option>
-                      <option value="0.75">Mức 3</option>
-                      <option value="1">Mức 4</option>
-                    </select>
-                  </td>
-                  <td id="est-${item.id}" style="font-family:var(--font-mono);font-weight:600;">—</td>
-                </tr>
-              `).join("")}
-            </tbody>
-          </table>
-        </div>
-        <div class="score-summary">
-          <span>Tổng điểm tự ước lượng theo Rubric</span>
-          <span class="score-big" id="score-total">Chưa tự đánh giá</span>
-        </div>
-      </section>
-
       <div class="page-nav-bottom">
         <a href="du-an.html" class="btn btn-outline">← Quay lại 6 Nhiệm vụ</a>
         <a href="xuat-pdf.html" class="btn btn-primary">🖨️ Mở bản xuất PDF lưu trữ</a>
       </div>
     `;
-
-    const selects = root.querySelectorAll(".score-select");
-    function updateScore() {
-      let total = 0;
-      let complete = true;
-      selects.forEach((sel) => {
-        const max = parseFloat(sel.getAttribute("data-max"));
-        const val = max * Number(sel.value);
-        total += val;
-        if (sel.value === "") complete = false;
-        const cell = document.getElementById("est-" + sel.getAttribute("data-id"));
-        if (cell) cell.textContent = sel.value === "" ? "—" : val.toFixed(2);
-      });
-      document.getElementById("score-total").textContent = complete ? `${total.toFixed(2)} / 10` : "Chưa tự đánh giá";
-    }
-    selects.forEach((sel) => sel.addEventListener("change", updateScore));
-    updateScore();
   }
 
   // ---------------- TRANG XUẤT PDF (xuat-pdf.html) ----------------
@@ -669,7 +619,7 @@
           <div style="font-size:0.88rem;font-weight:700;color:#0f766e;text-transform:uppercase;">${esc(DATA.courseName)}</div>
           <h1 style="margin:0.35rem 0 0.25rem;font-size:1.95rem;">BÁO CÁO DỰ ÁN CÁ NHÂN — DIGITAL PORTFOLIO</h1>
           <div style="font-size:0.95rem;color:#334155;">
-            <strong>Sinh viên:</strong> ${esc(p.fullName)} ${p.studentId ? `(${esc(p.studentId)})` : ""}<br />
+            <strong>Sinh viên:</strong> ${esc(p.fullName)} ${p.studentId ? `(<span class="student-id">${esc(p.studentId)}</span>)` : ""}<br />
             <strong>Ngành / Trường:</strong> ${esc(p.major)} — ${esc(p.university)}<br />
             <strong>Học kỳ:</strong> ${esc(DATA.academicTerm)}
           </div>
@@ -687,7 +637,7 @@
           <h2 style="color:#0f766e;margin:0 0 0.85rem;">II. Hệ thống 6 nhiệm vụ thực hành</h2>
           ${DATA.tasks.map((t) => `
             <div class="print-task">
-              <div style="font-family:var(--font-mono);font-size:0.8rem;color:#0f766e;font-weight:700;">${esc(t.shortLabel)} · ${esc(t.module)}</div>
+              <div style="font-size:0.8rem;color:#0f766e;font-weight:700;">${esc(t.shortLabel)} · ${esc(t.module)}</div>
               <h3 style="margin:0.2rem 0 0.45rem;">${esc(t.title)}</h3>
               <p><strong>Mục tiêu:</strong> ${esc(t.objective)}</p>
               <p><strong>Quy trình thực hiện:</strong> ${esc(t.summary)}</p>
