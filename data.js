@@ -141,30 +141,28 @@ window.PORTFOLIO_DATA = {
         "Em thử ba tác vụ gồm tóm tắt mục 8.1–8.3 của chương Photosynthesis trong Biology 2e (OpenStax), giải thích hiệu ứng nhà kính và tạo câu hỏi ôn tập quang hợp. Với từng tác vụ, em so sánh kết quả ở cả ba mức prompt cơ bản, cải tiến và nâng cao.",
       promptComparison: {
         toolUsed: "ChatGPT",
-        initialPrompt: `Tác vụ 1 — Tóm tắt quang hợp
-Hãy đọc tài liệu dưới đây và tóm tắt những nội dung chính về quá trình quang hợp ở thực vật. Trình bày ngắn gọn, dễ hiểu.
-https://openstax.org/books/biology-2e/pages/8-introduction
-
-Tác vụ 2 — Giải thích hiệu ứng nhà kính
-Hãy giải thích hiệu ứng nhà kính là gì. Trình bày ngắn gọn, dễ hiểu để sinh viên có thể nắm được khái niệm này.
-
-Tác vụ 3 — Tạo câu hỏi ôn tập quang hợp
-Hãy tạo 10 câu hỏi ôn tập về quá trình quang hợp ở thực vật. Các câu hỏi cần giúp sinh viên ghi nhớ và hiểu những kiến thức cơ bản của chủ đề.`,
-        initialOutputSummary:
-          "Ở tác vụ 1, bản tóm tắt có các kiến thức chính nhưng trọng tâm ôn tập chưa rõ. Ở tác vụ 2, câu trả lời dễ hiểu, nêu cơ chế và khí nhà kính ở mức khái quát. Ở tác vụ 3, AI tạo 10 câu tự luận theo mức nhận thức và sơ đồ tổng kết, chưa kèm đáp án.",
-        improvedPrompt: `Tác vụ 1 — Tóm tắt quang hợp
-Cải tiến
-Hãy tóm tắt tài liệu dưới đây về quá trình quang hợp ở thực vật.
+        introduction: "Em thử cùng một tác vụ với ba cách đặt câu hỏi. Khi đặt các câu trả lời cạnh nhau, em thấy rõ lúc nào chỉ cần nêu mục tiêu và lúc nào nên nói thêm về đối tượng, phạm vi hoặc cách trình bày.",
+        tasks: [
+          {
+            title: "Tác vụ 1 — Tóm tắt quang hợp",
+            initial: {
+              prompt: `Hãy đọc tài liệu dưới đây và tóm tắt những nội dung chính về quá trình quang hợp ở thực vật. Trình bày ngắn gọn, dễ hiểu.
+https://openstax.org/books/biology-2e/pages/8-introduction`,
+              review: "Bản đầu có đủ kiến thức chính, nhưng khi ôn em vẫn phải tự lọc xem phần nào cần nhớ."
+            },
+            improved: {
+              prompt: `Hãy tóm tắt tài liệu dưới đây về quá trình quang hợp ở thực vật.
 Yêu cầu:
 Chia nội dung thành các ý chính.
 Nêu khái niệm và vai trò của quang hợp.
 Trình bày các giai đoạn chính của quá trình quang hợp.
 Giữ lại những thuật ngữ khoa học quan trọng.
 Sử dụng ngôn ngữ dễ hiểu, phù hợp với sinh viên.
-https://openstax.org/books/biology-2e/pages/8-introduction
-
-Nâng cao
-Bạn là trợ giảng môn Sinh học. Hãy giúp tôi tóm tắt tài liệu dưới đây để phục vụ việc ôn tập.
+https://openstax.org/books/biology-2e/pages/8-introduction`,
+              review: "Khi em nêu rõ cần có khái niệm, vai trò, các giai đoạn và thuật ngữ, bản tóm tắt có bố cục dễ theo dõi hơn."
+            },
+            advanced: {
+              prompt: `Bạn là trợ giảng môn Sinh học. Hãy giúp tôi tóm tắt tài liệu dưới đây để phục vụ việc ôn tập.
 Yêu cầu:
 Chia nội dung thành các phần có tiêu đề rõ ràng.
 Với mỗi phần, trình bày ý chính và giải thích ngắn gọn.
@@ -172,21 +170,29 @@ Làm rõ mối liên hệ giữa pha sáng và chu trình Calvin.
 Giữ lại các khái niệm, thuật ngữ và thông tin quan trọng trong tài liệu.
 Cuối phần tóm tắt, lập một bảng gồm hai cột: "Nội dung" và "Kiến thức cần nhớ".
 Không tự ý bổ sung thông tin không có trong tài liệu. Nếu tài liệu chưa đề cập đến một nội dung nào đó, hãy nói rõ.
-https://openstax.org/books/biology-2e/pages/8-introduction
-
-Tác vụ 2 — Giải thích hiệu ứng nhà kính
-Cải tiến
-Hãy giải thích khái niệm hiệu ứng nhà kính.
+https://openstax.org/books/biology-2e/pages/8-introduction`,
+              review: "Em thấy bản này hữu ích khi ôn sâu vì giải thích mối liên hệ giữa pha sáng và chu trình Calvin. Bảng cuối giúp em tra nhanh, còn yêu cầu bám sát tài liệu giúp em đối chiếu thông tin dễ hơn."
+            }
+          },
+          {
+            title: "Tác vụ 2 — Giải thích hiệu ứng nhà kính",
+            initial: {
+              prompt: `Hãy giải thích hiệu ứng nhà kính là gì. Trình bày ngắn gọn, dễ hiểu để sinh viên có thể nắm được khái niệm này.`,
+              review: "Em đọc là hiểu khái niệm chung và biết một số khí nhà kính, nhưng cơ chế vẫn còn khá khái quát."
+            },
+            improved: {
+              prompt: `Hãy giải thích khái niệm hiệu ứng nhà kính.
 Yêu cầu:
 Nêu định nghĩa và nguyên nhân hình thành hiệu ứng nhà kính.
 Giải thích cơ chế hoạt động theo từng bước.
 Nêu một số khí nhà kính phổ biến.
 Phân biệt hiệu ứng nhà kính tự nhiên và hiện tượng nóng lên toàn cầu.
 Đưa ra ví dụ thực tế để minh họa.
-Sử dụng ngôn ngữ dễ hiểu, phù hợp với sinh viên.
-
-Nâng cao
-Bạn là giảng viên môn Khoa học môi trường. Hãy giải thích hiệu ứng nhà kính cho một sinh viên chưa có kiến thức chuyên sâu về khí hậu.
+Sử dụng ngôn ngữ dễ hiểu, phù hợp với sinh viên.`,
+              review: "Em dễ theo dõi cơ chế hơn khi ChatGPT giải thích theo bốn bước và đưa ví dụ. Yêu cầu phân biệt hiệu ứng tự nhiên với nóng lên toàn cầu cũng giúp câu trả lời có trọng tâm."
+            },
+            advanced: {
+              prompt: `Bạn là giảng viên môn Khoa học môi trường. Hãy giải thích hiệu ứng nhà kính cho một sinh viên chưa có kiến thức chuyên sâu về khí hậu.
 Yêu cầu:
 Bắt đầu bằng một tình huống thực tế hoặc phép so sánh gần gũi để dẫn nhập khái niệm.
 Giải thích cơ chế hiệu ứng nhà kính theo trình tự: bức xạ Mặt Trời đi vào khí quyển → bề mặt Trái Đất hấp thụ năng lượng → Trái Đất phát ra bức xạ hồng ngoại → khí nhà kính hấp thụ và phát xạ lại một phần năng lượng.
@@ -194,21 +200,29 @@ Giải thích vai trò của các khí nhà kính như CO₂, CH₄ và hơi nư
 Phân biệt hiệu ứng nhà kính tự nhiên với hiệu ứng nhà kính tăng cường do hoạt động của con người.
 Đưa ra ví dụ thực tế và một số hậu quả của hiện tượng nóng lên toàn cầu.
 Cuối bài, lập bảng gồm hai cột: "Khái niệm" và "Nội dung cần nhớ".
-Trình bày theo từng bước, giải thích rõ mối liên hệ giữa các bước, tránh sử dụng thuật ngữ chuyên môn mà không giải thích.
-
-Tác vụ 3 — Tạo câu hỏi ôn tập quang hợp
-Cải tiến
-Hãy tạo bộ câu hỏi ôn tập về quá trình quang hợp ở thực vật.
+Trình bày theo từng bước, giải thích rõ mối liên hệ giữa các bước, tránh sử dụng thuật ngữ chuyên môn mà không giải thích.`,
+              review: "Tình huống mở đầu giúp em hình dung hiện tượng trước khi đọc phần cơ chế. Sơ đồ và bảng tổng kết giúp em lần lại từng bước và phân biệt hiệu ứng tự nhiên với phần tăng cường do con người."
+            }
+          },
+          {
+            title: "Tác vụ 3 — Tạo câu hỏi ôn tập quang hợp",
+            initial: {
+              prompt: `Hãy tạo 10 câu hỏi ôn tập về quá trình quang hợp ở thực vật. Các câu hỏi cần giúp sinh viên ghi nhớ và hiểu những kiến thức cơ bản của chủ đề.`,
+              review: "Em có 10 câu tự luận theo mức nhận thức và một sơ đồ tổng kết. Vì chưa có đáp án, em phải tự tìm tài liệu để kiểm tra."
+            },
+            improved: {
+              prompt: `Hãy tạo bộ câu hỏi ôn tập về quá trình quang hợp ở thực vật.
 Yêu cầu:
 Tạo 10 câu hỏi trắc nghiệm, mỗi câu có 4 phương án lựa chọn.
 Tạo thêm 5 câu hỏi tự luận ngắn.
 Nội dung bao gồm khái niệm, vai trò, pha sáng và chu trình Calvin.
 Câu hỏi có mức độ từ dễ đến trung bình.
 Cung cấp đáp án cho từng câu hỏi.
-Trình bày rõ ràng, dễ sử dụng để ôn tập.
-
-Nâng cao
-Bạn là giảng viên môn Sinh học, có nhiệm vụ xây dựng bộ câu hỏi ôn tập giúp sinh viên hiểu và ghi nhớ kiến thức về quá trình quang hợp ở thực vật.
+Trình bày rõ ràng, dễ sử dụng để ôn tập.`,
+              review: "Với 10 câu trắc nghiệm, 5 câu tự luận ngắn và đáp án, em có thể tự làm rồi kiểm tra ngay những phần còn nhầm."
+            },
+            advanced: {
+              prompt: `Bạn là giảng viên môn Sinh học, có nhiệm vụ xây dựng bộ câu hỏi ôn tập giúp sinh viên hiểu và ghi nhớ kiến thức về quá trình quang hợp ở thực vật.
 Hãy tạo một bộ câu hỏi theo các yêu cầu sau:
 Chia câu hỏi thành ba mức độ:
 Nhận biết: kiểm tra khả năng ghi nhớ khái niệm và thuật ngữ.
@@ -224,8 +238,10 @@ Nhận biết: Nêu khái niệm hoặc xác định chức năng của một th
 Thông hiểu: Giải thích vì sao một quá trình xảy ra hoặc mối liên hệ giữa hai giai đoạn.
 Vận dụng: Dựa vào một tình huống giả định để dự đoán sự thay đổi của quá trình.
 Hãy trình bày riêng phần câu hỏi và phần đáp án để người học có thể tự làm trước khi kiểm tra kết quả.`,
-        improvedOutputSummary:
-          "Tác vụ 1: Bản cải tiến định hướng rõ khái niệm, vai trò, các giai đoạn và thuật ngữ. Bản nâng cao có tiêu đề, bảng tổng hợp, giới hạn tài liệu và làm rõ liên hệ giữa pha sáng với chu trình Calvin. Tác vụ 2: Bản cải tiến giải thích cơ chế theo bốn bước và có ví dụ. Bản nâng cao thêm tình huống dẫn nhập, sơ đồ và bảng tổng kết. Tác vụ 3: Bản cải tiến có 10 câu trắc nghiệm, 5 câu tự luận và đáp án. Bản nâng cao có 12 câu trắc nghiệm theo ba mức, 3 câu tự luận và phần giải thích đáp án. Báo cáo nhận xét các bản nâng cao dài hơn, nên mức chi tiết cần phù hợp với mục đích ôn tập.",
+              review: "Em thích cách 12 câu trắc nghiệm được chia đều theo ba mức và có giải thích đáp án. Ba câu tự luận ngắn giúp em luyện nối kiến thức giữa pha sáng và chu trình Calvin. Bản này dài hơn, nên em dùng khi có thời gian luyện sâu."
+            }
+          }
+        ],
         techniquesApplied: [
           "Role prompting: giao vai trò trợ giảng hoặc giảng viên",
           "Nêu đối tượng và mục tiêu học tập",

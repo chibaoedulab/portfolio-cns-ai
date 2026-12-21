@@ -251,6 +251,18 @@
   }
 
   // ---------------- TRANG DỰ ÁN (du-an.html) ----------------
+  function formatComparisonPrompt(prompt) {
+    const [opening, ...requirements] = prompt.split(/\n(?=Yêu cầu:|Hãy tạo một bộ câu hỏi theo các yêu cầu sau:|Ví dụ về cách phân loại:)/);
+    return esc(opening) + requirements.map((section) => {
+      const [heading, ...lines] = section.split("\n");
+      const trailingLine = /^(https?:|Hãy trình bày riêng)/.test(lines.at(-1)) ? lines.pop() : "";
+      return `<div class="prompt-requirements">${esc(heading)}
+        <ul>${lines.map((line) => `<li>${esc(line)}</li>`).join("")}</ul>
+        ${esc(trailingLine)}
+      </div>`;
+    }).join("");
+  }
+
   function renderTaskDetails(task) {
     let specificHtml = "";
 
@@ -318,29 +330,36 @@
     // NV3: So sánh Prompt
     if (task.promptComparison) {
       const pc = task.promptComparison;
+      const levels = [
+        { key: "initial", label: "Ban đầu" },
+        { key: "improved", label: "Cải tiến" },
+        { key: "advanced", label: "Nâng cao" }
+      ];
       specificHtml += `
-        <div class="sub-block">
-          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.5rem;">
-            <h4 style="margin:0;">So sánh Prompt & Kết quả (${esc(pc.toolUsed)})</h4>
-            <div class="prompt-tabs" data-prompt-switch>
-              <button type="button" class="prompt-tab active" data-mode="compare">Song song</button>
-              <button type="button" class="prompt-tab" data-mode="initial">Chỉ bản đầu</button>
-              <button type="button" class="prompt-tab" data-mode="improved">Cải tiến & nâng cao</button>
-            </div>
+        <section class="sub-block prompt-comparison">
+          <h4>So sánh Prompt & Kết quả (${esc(pc.toolUsed)})</h4>
+          <p>${esc(pc.introduction)}</p>
+          <div class="prompt-tabs" role="group" aria-label="Mức prompt" data-prompt-switch>
+            <button type="button" class="prompt-tab active" aria-pressed="true" data-mode="all">Cả 3 mức</button>
+            ${levels.map(({ key, label }) => `
+              <button type="button" class="prompt-tab" aria-pressed="false" data-mode="${key}">${label}</button>
+            `).join("")}
           </div>
-          <div class="grid-2" id="prompt-grid">
-            <div class="prompt-box" data-box="initial">
-              <div class="prompt-label">Prompt ban đầu</div>
-              <div class="prompt-text">${esc(pc.initialPrompt)}</div>
-              <div class="prompt-result"><strong>Nhận xét đầu ra:</strong> ${esc(pc.initialOutputSummary)}</div>
-            </div>
-            <div class="prompt-box improved" data-box="improved">
-              <div class="prompt-label">Prompt cải tiến & nâng cao</div>
-              <div class="prompt-text">${esc(pc.improvedPrompt)}</div>
-              <div class="prompt-result"><strong>Nhận xét đầu ra:</strong> ${esc(pc.improvedOutputSummary)}</div>
-            </div>
-          </div>
-        </div>
+          ${pc.tasks.map((exercise) => `
+            <section class="prompt-task">
+              <h5>${esc(exercise.title)}</h5>
+              <div class="prompt-levels">
+                ${levels.map(({ key, label }) => `
+                  <article class="prompt-box ${key}" data-box="${key}">
+                    <h6 class="prompt-label">Prompt ${label.toLowerCase()}</h6>
+                    <div class="prompt-text">${formatComparisonPrompt(exercise[key].prompt)}</div>
+                    <div class="prompt-result"><strong>Nhận xét đầu ra:</strong> ${esc(exercise[key].review)}</div>
+                  </article>
+                `).join("")}
+              </div>
+            </section>
+          `).join("")}
+        </section>
         <div class="sub-block">
           <h4>Nguyên tắc Prompt Engineering đã áp dụng</h4>
           <div class="tag-list">
@@ -502,30 +521,21 @@
     });
 
     // Chuyển chế độ xem Prompt NV3
-    const switchWrap = root.querySelector("[data-prompt-switch]");
-    if (switchWrap) {
-      const tabs = switchWrap.querySelectorAll(".prompt-tab");
-      const grid = root.querySelector("#prompt-grid");
-      const boxInit = root.querySelector("[data-box='initial']");
-      const boxImp = root.querySelector("[data-box='improved']");
-      tabs.forEach((tab) => {
-        tab.addEventListener("click", () => {
-          tabs.forEach((t) => t.classList.remove("active"));
-          tab.classList.add("active");
-          const mode = tab.getAttribute("data-mode");
-          if (mode === "compare") {
-            grid.style.gridTemplateColumns = "";
-            boxInit.style.display = "block";
-            boxImp.style.display = "block";
-          } else if (mode === "initial") {
-            grid.style.gridTemplateColumns = "1fr";
-            boxInit.style.display = "block";
-            boxImp.style.display = "none";
-          } else {
-            grid.style.gridTemplateColumns = "1fr";
-            boxInit.style.display = "none";
-            boxImp.style.display = "block";
-          }
+    const comparison = root.querySelector(".prompt-comparison");
+    if (comparison) {
+      const buttons = comparison.querySelectorAll("[data-mode]");
+      const boxes = comparison.querySelectorAll("[data-box]");
+      buttons.forEach((button) => {
+        button.addEventListener("click", () => {
+          const mode = button.dataset.mode;
+          comparison.classList.toggle("prompt-single-level", mode !== "all");
+          buttons.forEach((option) => {
+            option.classList.toggle("active", option === button);
+            option.setAttribute("aria-pressed", String(option === button));
+          });
+          boxes.forEach((box) => {
+            box.hidden = mode !== "all" && box.dataset.box !== mode;
+          });
         });
       });
     }
