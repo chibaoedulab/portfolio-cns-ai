@@ -128,28 +128,25 @@
     });
   }
 
-  // Helper hiển thị ảnh + placeholder thân thiện nếu người dùng chưa tải ảnh lên
-  function renderMediaGrid(images) {
-    if (!images || images.length === 0) return "";
+  function renderTaskEvidence(images = []) {
+    const publishedImages = images.filter((img) => img.published !== false);
+    if (!publishedImages.length) return "";
     return `
-      <div class="media-grid">
-        ${images.map((img) => `
-          <figure class="media-item" style="margin:0;">
-            <img
-              src="${esc(img.src)}"
-              alt="${esc(img.caption)}"
-              data-zoomable="true"
-              data-caption="${esc(img.caption)}"
-              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-            />
-            <div class="media-placeholder" style="display:none;">
-              <strong>🖼️ Chưa có ảnh minh chứng</strong>
-              <span>Hãy đặt ảnh thật vào đúng đường dẫn:</span>
-              <code class="inline-code">${esc(img.src)}</code>
-            </div>
-            <figcaption class="media-caption">${esc(img.caption)}</figcaption>
-          </figure>
-        `).join("")}
+      <div class="sub-block">
+        <h4>Ảnh minh chứng</h4>
+        <div class="media-grid">
+          ${publishedImages.map((img) => `
+            <figure class="media-item" style="margin:0;">
+              <img
+                src="${esc(img.src)}"
+                alt="${esc(img.caption)}"
+                data-zoomable="true"
+                data-caption="${esc(img.caption)}"
+              />
+              <figcaption class="media-caption">${esc(img.caption)}</figcaption>
+            </figure>
+          `).join("")}
+        </div>
       </div>
     `;
   }
@@ -182,7 +179,7 @@
           <h1>${esc(p.fullName)}</h1>
           <div class="hero-meta">
             ${esc(p.major)} · ${esc(p.university)}<br />
-            ${esc(DATA.academicTerm)}${p.studentId ? " · " + esc(p.studentId) : ""}${p.email && !p.email.startsWith("[") ? `<br /><a href="mailto:${esc(p.email)}">${esc(p.email)}</a>` : ""}
+            ${esc(DATA.academicTerm)}${p.studentId ? " · " + esc(p.studentId) : ""}${p.email ? `<br /><a href="mailto:${esc(p.email)}">${esc(p.email)}</a>` : ""}
           </div>
           <p class="hero-bio">${esc(p.shortBio)}</p>
           <div class="hero-actions">
@@ -193,17 +190,18 @@
         </div>
         <div class="avatar-card">
           <div class="avatar-frame">
-            <img
-              src="${esc(p.avatar)}"
-              alt="Ảnh đại diện ${esc(p.fullName)}"
-              data-zoomable="true"
-              data-caption="${esc(p.fullName)}"
-              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-            />
-            <div class="avatar-fallback" style="display:none;">
-              <div class="initials">${esc(getInitials(p.fullName))}</div>
-              <div>Đặt ảnh cá nhân tại<br /><code class="inline-code">${esc(p.avatar)}</code></div>
-            </div>
+            ${p.avatar && p.avatarPublished !== false ? `
+              <img
+                src="${esc(p.avatar)}"
+                alt="Ảnh đại diện ${esc(p.fullName)}"
+                data-zoomable="true"
+                data-caption="${esc(p.fullName)}"
+              />
+            ` : `
+              <div class="avatar-fallback" aria-hidden="true">
+                <div class="initials">${esc(getInitials(p.fullName))}</div>
+              </div>
+            `}
           </div>
           <div class="avatar-caption">${esc(p.tagline)}</div>
         </div>
@@ -284,7 +282,7 @@
     if (task.operators) {
       specificHtml += `
         <div class="sub-block">
-          <h4>Chiến lược, từ khóa và toán tử tìm kiếm</h4>
+          <h4>Chiến lược và từ khóa tìm kiếm</h4>
           <div class="table-wrap">
             <table>
               <thead><tr><th>Cách tra cứu</th><th>Tác dụng</th><th>Từ khóa hoặc câu lệnh</th></tr></thead>
@@ -429,7 +427,14 @@
       `;
     }
 
-    return specificHtml;
+    const reportHtml = (task.reportSections || []).map((section) => `
+      <div class="sub-block">
+        <h4>${esc(section.title)}</h4>
+        <p>${esc(section.text)}</p>
+      </div>
+    `).join("");
+
+    return specificHtml + reportHtml;
   }
 
   function renderProjectsPage() {
@@ -441,7 +446,7 @@
       <section class="page-banner">
         <span class="eyebrow">📂 Trang Dự án</span>
         <h1>6 Nhiệm vụ thực hành</h1>
-        <p>Tổng hợp mục tiêu, quy trình thực hiện, sản phẩm cuối cùng và ảnh chụp minh chứng thật của từng bài tập từ Chương 1 đến Chương 6. Bấm vào ảnh để phóng to.</p>
+        <p>Sáu báo cáo thực hành của Hoàng Chí Bảo ghi lại cách tổ chức dữ liệu, đọc tài liệu vật lý, thử nghiệm prompt, phối hợp trong EzStudy, thiết kế infographic và sử dụng AI có trách nhiệm.</p>
         <div class="filter-bar" id="filter-bar">
           <button type="button" class="filter-pill active" data-filter="all">Tất cả (6)</button>
           ${DATA.tasks.map((t) => `
@@ -470,12 +475,7 @@
               <p>${esc(task.summary)}</p>
             </div>
             ${renderTaskDetails(task)}
-            ${task.images && task.images.length ? `
-              <div class="sub-block">
-                <h4>Ảnh chụp minh chứng</h4>
-                ${renderMediaGrid(task.images)}
-              </div>
-            ` : ""}
+            ${renderTaskEvidence(task.images)}
             ${renderAttachments(task.attachments)}
           </article>
         `).join("")}
@@ -656,7 +656,7 @@
       <div class="print-toolbar">
         <div>
           <strong>Bản tổng hợp khổ A4 (dùng để lưu PDF nộp kèm URL)</strong><br />
-          <span style="font-size:0.86rem;color:var(--text-muted);">Mẹo: Khi hộp thoại in mở ra, chọn <em>Save as PDF</em> và bật tùy chọn <em>Background graphics</em>.</span>
+          <span style="font-size:0.86rem;color:var(--text-muted);">Trong hộp thoại in, chọn <em>Save as PDF</em> và bật tùy chọn <em>Background graphics</em>.</span>
         </div>
         <div style="display:flex;gap:0.5rem;">
           <a href="index.html" class="btn btn-outline btn-sm">← Quay lại</a>
@@ -692,12 +692,7 @@
               <p><strong>Mục tiêu:</strong> ${esc(t.objective)}</p>
               <p><strong>Quy trình thực hiện:</strong> ${esc(t.summary)}</p>
               ${renderTaskDetails(t)}
-              ${t.images && t.images.length ? `
-                <div style="margin-top:0.75rem;">
-                  <strong>Minh chứng hình ảnh:</strong>
-                  ${renderMediaGrid(t.images)}
-                </div>
-              ` : ""}
+              ${renderTaskEvidence(t.images)}
               ${renderAttachments(t.attachments)}
             </div>
           `).join("")}
