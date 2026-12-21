@@ -1,0 +1,9 @@
+Thư mục chứa ảnh minh chứng thật của bạn.
+Đặt tên đúng chữ thường, không dấu, không khoảng trắng (GitHub phân biệt HOA/thường):
+- avatar.jpg                     (Ảnh đại diện trang Giới thiệu)
+- nv1-cay-thu-muc.png            (Ảnh chụp cấu trúc thư mục thật)
+- nv2-ket-qua-tim-kiem.png       (Ảnh chụp kết quả tìm kiếm nâng cao)
+- nv3-so-sanh-prompt.png         (Ảnh chụp thử nghiệm Prompt thật)
+- nv4-quan-ly-du-an.png          (Ảnh chụp bảng Trello/Notion/...)
+- nv5-san-pham-ai.png            (Sản phẩm nội dung số hoàn thiện)
+- nv6-infographic-dao-duc.png    (Infographic AI có trách nhiệm - nếu có)
