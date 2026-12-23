@@ -357,6 +357,7 @@ main { padding-block: var(--space-section); }
 .task-card-header + .sub-block { padding-top: var(--inset); }
 
 @media screen {
+  .task-card > .callout,
   .sub-block :is(p, .clean-list, .callout, .prompt-text, .prompt-result, .code-box) {
     max-width: none;
   }
@@ -367,25 +368,9 @@ main { padding-block: var(--space-section); }
 }
 
 @media screen and (min-width: 960px) {
-  .sub-block:not(.prompt-comparison):not(:has(.table-wrap, .code-box, .prompt-comparison, .media-grid, .grid-2, .grid-3, .video-embed)) {
-    display: grid;
-    grid-template-columns: minmax(200px, 250px) minmax(0, 1fr);
-    gap: 0.75rem 2.5rem;
-
-    > h4 {
-      grid-column: 1;
-      margin-bottom: 0;
-    }
-
-    > :not(h4) {
-      grid-column: 2;
-      min-width: 0;
-    }
-
-    .sub-block + & {
-      border-top: 1px solid var(--border);
-      padding-top: 1.25rem;
-    }
+  .task-card > :is(.sub-block:not(.prompt-comparison), .callout) + .sub-block:not(.prompt-comparison) {
+    border-top: 1px solid var(--border);
+    padding-top: 1.25rem;
   }
 }
 
