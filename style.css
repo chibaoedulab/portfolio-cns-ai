@@ -50,7 +50,7 @@
   --accent: #0F766E;
   --on-accent: #FFFFFF;
   --mono: "JetBrains Mono", monospace;
-  --measure: 65ch;
+  --measure: none;
   --radius-card: 14px;
   --radius-block: 10px;
   --radius-control: 8px;
@@ -315,10 +315,19 @@ main { padding-block: var(--space-section); }
 .filter-bar {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: stretch;
   margin-top: 1.45rem;
 }
 
-.filter-pill { justify-content: start; }
+.filter-pill {
+  min-width: 0;
+  justify-content: start;
+  overflow-wrap: anywhere;
+}
+
+@media screen and (768px < width < 1200px) {
+  .filter-pill:first-child { grid-column: span 2; }
+}
 
 @media (min-width: 1200px) {
   .filter-bar { grid-template-columns: repeat(7, minmax(0, 1fr)); }
@@ -332,9 +341,8 @@ main { padding-block: var(--space-section); }
 .task-card {
   min-width: 0;
   padding-bottom: var(--inset);
+  border: 1px solid var(--border);
   border-radius: var(--radius-card);
-  outline: 1px solid var(--border);
-  outline-offset: -1px;
   background: var(--surface);
 }
 
@@ -356,28 +364,10 @@ main { padding-block: var(--space-section); }
 .task-card > .sub-block { padding-inline: var(--inset); }
 .task-card-header + .sub-block { padding-top: var(--inset); }
 
-@media screen {
-  .task-card > .callout,
-  .sub-block :is(p, .clean-list, .callout, .prompt-text, .prompt-result, .code-box) {
-    max-width: none;
-  }
-
-  .sub-block :is(.table-wrap, .code-box, .grid-2, .grid-3, .media-grid) {
-    width: 100%;
-  }
-}
-
-@media screen and (min-width: 960px) {
-  .task-card > :is(.sub-block:not(.prompt-comparison), .callout) + .sub-block:not(.prompt-comparison) {
-    border-top: 1px solid var(--border);
-    padding-top: 1.25rem;
-  }
-}
-
 .clean-list { max-width: var(--measure); margin-block: 0; padding-inline-start: 1.3rem; }
 .clean-list li + li { margin-top: 0.45rem; }
 .callout {
-  max-width: 76ch;
+  max-width: none;
   margin-top: 1.5rem;
   padding: 0.15rem 0 0.15rem 1rem;
   border-inline-start: 2px solid var(--border);
@@ -390,7 +380,7 @@ main { padding-block: var(--space-section); }
 .student-id, code, pre { font-family: var(--mono); }
 .inline-code { overflow-wrap: anywhere; font-size: 0.9em; }
 .code-box {
-  max-width: 80ch;
+  max-width: none;
   margin: 0;
   padding: 0.9rem 1rem;
   overflow-x: auto;
@@ -421,9 +411,9 @@ tbody tr:last-child td { border-bottom: 0; }
 .prompt-task > h5 { margin-bottom: 0.9rem; }
 .prompt-levels { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
 
-@media (min-width: 1024px) {
+@media screen and (min-width: 1024px) {
   .task-card .prompt-levels { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .task-card .prompt-single-level .prompt-levels { grid-template-columns: minmax(0, 65ch); }
+  .task-card .prompt-single-level .prompt-levels { grid-template-columns: minmax(0, 1fr); }
 }
 
 .prompt-box { min-width: 0; padding-top: 0.8rem; border-top: 1px solid var(--border); }
@@ -541,6 +531,43 @@ img[data-zoomable="true"] { cursor: zoom-in; }
 .print-section h2 { color: var(--text) !important; font-size: clamp(1.2rem, 2.3vw, 1.55rem); }
 .print-task { margin-top: 1.5rem; padding-top: 1.25rem; border-top: 1px solid var(--border); }
 .print-doc .prompt-tabs, .print-doc .no-print { display: none; }
+
+@media screen {
+  .card :is(p, .clean-list),
+  .page-banner p,
+  .sub-block :is(p, .clean-list, .callout, .prompt-text, .prompt-result, .code-box, .table-wrap, .grid-2, .grid-3, .media-grid) {
+    width: 100%;
+  }
+
+  .task-card > .callout {
+    width: calc(100% - 2 * var(--inset));
+  }
+
+  .task-card > :is(.sub-block, .callout, .table-wrap, .media-grid, .prompt-comparison) {
+    margin-top: 1.5rem;
+  }
+
+  .task-card > :is(.table-wrap, .media-grid, .prompt-comparison) {
+    padding-inline: var(--inset);
+  }
+
+  .task-card-header + :is(.sub-block, .prompt-comparison) { margin-top: 0; }
+
+  .task-card-header + .prompt-comparison { border-top: 0; }
+
+  .task-card > :is(.sub-block:not(.prompt-comparison), .callout) + .sub-block:not(.prompt-comparison) {
+    border-top: 1px solid var(--border);
+    padding-top: 1.25rem;
+  }
+
+  .sub-block > :not(h4) + :is(.table-wrap, .media-grid) { margin-top: 1rem; }
+}
+
+@media screen and (min-width: 1024px) {
+  #nv-2 .sub-block:has(.table-wrap) + .sub-block:has(.table-wrap) th:nth-child(2) { min-width: 8.5rem; }
+  #nv-2 .sub-block:has(.table-wrap) + .sub-block:has(.table-wrap) th:nth-child(3) { min-width: 6rem; }
+  #nv-2 .table-wrap a:is([href^="https://doi.org/"], [href^="https://dx.doi.org/"]) { overflow-wrap: break-word; }
+}
 
 @media (max-width: 768px) {
   .nav-inner { justify-content: space-between; }
