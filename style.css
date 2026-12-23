@@ -745,19 +745,6 @@ tr:last-child td {
   }
 }
 
-@media screen and (min-width: 1100px) {
-  #app-projects .prompt-comparison {
-    position: relative;
-    left: 50%;
-    width: min(1320px, calc(100vw - 4rem));
-    transform: translateX(-50%);
-    padding: 1.25rem;
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    background: var(--surface);
-  }
-}
-
 /* Prompt Compare */
 .prompt-tabs {
   display: inline-flex;
@@ -1121,6 +1108,35 @@ tr:last-child td {
 
   main {
     padding-block: clamp(1rem, 3vw, 2.5rem) clamp(2rem, 5vw, 4rem);
+  }
+
+  [data-page="projects"] main.container {
+    max-width: 1320px;
+    width: min(1320px, calc(100% - 32px));
+    margin-inline: auto;
+    box-sizing: border-box;
+  }
+
+  #app-projects #nv-3 {
+    --nv3-padding: clamp(1rem, 4vw, 2.25rem);
+    padding: var(--nv3-padding) 0;
+    border: 0;
+    box-shadow: inset 0 0 0 1px var(--border), var(--shadow-sm);
+  }
+
+  #app-projects #nv-3 > :not(.prompt-comparison) {
+    margin-inline: var(--nv3-padding);
+  }
+
+  #app-projects .prompt-comparison {
+    width: 100%;
+    margin-top: 24px;
+    padding-inline: var(--nv3-padding);
+  }
+
+  #app-projects .prompt-comparison :is(.prompt-tabs, .prompt-task, .prompt-levels, .prompt-box) {
+    width: 100%;
+    min-width: 0;
   }
 
   .nav-inner {
